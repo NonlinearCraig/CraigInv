@@ -1,0 +1,13 @@
+*.lic
+*.asv
+*.m~
+*.code-workspace
+*.tmp
+*.pyc
+*.log.tmp
+__pycache__/
+.ipynb_checkpoints/
+/runs/
+/references/
+.DS_Store
+Thumbs.db

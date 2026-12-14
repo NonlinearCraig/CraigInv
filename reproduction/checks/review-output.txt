@@ -1,0 +1,20 @@
+freire2-Prajna-6-full pass
+freire2-Prajna-6-nb pass
+freire2-Craig-0 counterexample InputForm[{{x -> 1848727/262144, r -> 89/64, s -> 24787/4096, a -> 7817/1024}}]
+freire2-Craig-0 {False, True, False}
+freire2-Craig-3 pass
+freire1-Craig-0-and-CP-0 pass
+illinois-Prajna-1 pass
+firefly-CP-1 pass
+firefly-CP-2 counterexample InputForm[{{d -> 200, s -> -200, e -> 9549426812200/95739095417, i -> 9598392271200/95739095417, t -> 200}}]
+firefly-CP-2 {False, False, False, False, True, True, False, False, False}
+z3sqrt-CP-log pass
+z3sqrt-CP-nb pass
+mannadiv-CP-log pass
+mannadiv-CP-nb pass
+circuit-CP-log pass
+circuit-CP-nb pass
+petter-Prajna-log pass
+petter-Prajna-nb pass
+freire1-Prajna-log pass
+freire1-Prajna-nb pass

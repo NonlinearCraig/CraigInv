@@ -16,7 +16,7 @@ prelist={pre_ineq};
 
 %neg_post_cond
 neg_post1=[va-ve-vq^2];
-negpostlist=[neg_post1];
+negpostlist={neg_post1};
 d_neg=2;
 
 

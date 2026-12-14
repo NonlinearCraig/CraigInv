@@ -1,8 +1,8 @@
 function algorithm(benchmark)
 yalmip('clear')
 run(strcat(benchmark,'.m'))
-diary on;
 diary(strcat(benchmark,'.txt'));
+closeDiary = onCleanup(@() diary('off'));
 tic;
 
 % read benchmarks;
@@ -61,7 +61,7 @@ if diagnostics.problem == 0
     s = strrep(s, 'vars(3)', 'x3');
     sdisplay(s);
 else
-    fprintf('No initial solution is found:\n'); 
+    error('CraigInv:InitialSolve', 'Initialization failed: %s', diagnostics.info);
 end
 
 %generate p_val
@@ -98,12 +98,15 @@ for times=1:max_iter
 
     %solve constraint
     for i =1:r_num
-        sdp_cons=Loop(replace(ht_y,xvars,f(i,:)),[ht_x,guard,loop_cond(i)],t_xy,lambda,sdp_cons,wi_deg);
+        sdp_cons=Loop(replace(ht_y,xvars,f(i,:)),[ht_x,guard,loop_cond(i,:)],t_xy,lambda,sdp_cons,wi_deg);
         wh_coef{i}=sdp_cons{7};
     end
     sdp_var = sdp_cons{2};
     constraints = sdp_cons{3};
     diagnostics=  solvesos(constraints, lambda, options, sdp_var);
+    if diagnostics.problem ~= 0
+        error('CraigInv:MultiplierSolve', 'Iteration %d: %s', times, diagnostics.info);
+    end
     
     %print info.
     for i=1:r_num
@@ -135,7 +138,7 @@ for times=1:max_iter
     for i =1:r_num
         inv_ineq_y=replace(inv_ineq,xvars,f(i,:));
         wht_xy=dot(wht_xy_m,wh_coef{i});
-        sdp_cons=Loop(-inv_ineq*wht_xy+inv_ineq_y,[guard,x_bound,loop_cond(i)],t_xy,lambda,sdp_cons,wi_deg);
+        sdp_cons=Loop(-inv_ineq*wht_xy+inv_ineq_y,[guard,x_bound,loop_cond(i,:)],t_xy,lambda,sdp_cons,wi_deg);
     end
 
 
@@ -144,6 +147,9 @@ for times=1:max_iter
     constraints = sdp_cons{3};
     constraints=[constraints;coef_bound];
     diagnostics=  solvesos(constraints, lambda, options, sdp_var);
+    if diagnostics.problem ~= 0
+        error('CraigInv:CandidateSolve', 'Iteration %d: %s', times, diagnostics.info);
+    end
 
     toc;
     myprint(diagnostics,times,lambda);
@@ -154,8 +160,6 @@ for times=1:max_iter
 
 
 end
-
-diary off;
 
 end
 

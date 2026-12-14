@@ -1,68 +1,44 @@
+# CraigInv
 
-# Artifact Evaluation: Baseline Reproduction Guide
+CraigInv synthesizes polynomial loop invariants and checks them against the initial states, every loop branch and the exit condition.
 
-This repository contains the benchmark suite, execution scripts, and necessary environments to reproduce the baseline results presented in our paper. The baselines include **CraigInv**, **NoCraig**, **Prajna**, **CraigPrajna**, **BCDC**, **PolySynth**, and **LaM4Inv**.
+[Benchmark 2 instructions](matlab/Benchmark2/README.md) · [Results and timing notes](reproduction/README.md) · [中文运行说明](matlab/Benchmark2/README.zh-CN.md)
 
----
+## Reproduce the experiments
 
-## 🛠️ Prerequisites
+Run these commands from the repository root. The first command needs only Python 3.9 or later. It checks the saved Benchmark 2 logs and reconstructs both tables using the archived observations for the other methods.
 
-Before running the experiments, please ensure the following software dependencies are installed and configured on your system:
+```sh
+python reproduction/tables.py
+```
 
-* **MATLAB** (Required for CraigInv, NoCraig, Prajna, and CraigPrajna)
-* **Wolfram Mathematica** (Required for BCDC)
-* **Python / C++ Build Tools** (Required for external baselines PolySynth and LaM4Inv)
+To check the saved candidates independently, run the Wolfram verifier with a new output filename for each run.
 
----
+```sh
+wolframscript -file matlab/Benchmark2/Verify.wls matlab/Benchmark2/evidence/main main-recheck.json
+wolframscript -file matlab/Benchmark2/Verify.wls matlab/Benchmark2/evidence/ablation ablation-recheck.json
+```
 
-## 🚀 Reproducing Baseline Results
+For a fresh synthesis and verification run, configure MATLAB, YALMIP, MOSEK and WolframScript as described in the [setup guide](matlab/Benchmark2/README.md). On Windows, run the following in PowerShell.
 
-### 1. MATLAB-based Baselines
-**(CraigInv, NoCraig, Prajna, and CraigPrajna)**
+```powershell
+.\matlab\Benchmark2\Run.ps1
+```
 
-These tools are integrated into a unified MATLAB evaluation framework.
+## Repository contents
 
-**Execution Steps:**
+| Location | Contents |
+|---|---|
+| [matlab/Benchmark2](matlab/Benchmark2/) | Current MATLAB implementation for the 18 masked programs, Wolfram verifier and independent main and ablation runs |
+| [reproduction](reproduction/) | Machine-readable [Table 1](reproduction/table1.csv) and [Table 2](reproduction/table2.csv), raw timing inputs, aggregation code and a record of timing corrections |
+| [bench1](bench1/) | Benchmark 1 programs, original drivers, notebooks and saved results |
+| [bench2](bench2/) | Historical Benchmark 2 programs and comparison methods, including an earlier single-inequality CraigInv experiment |
+| [ablation](ablation/) | Original variant implementations, verification notebooks and per-instance logs |
 
-1. Launch MATLAB and open this repository's directory.
-2. Add the baseline folder to your MATLAB path. 
+The current CraigInv column for Benchmark 2 comes from `matlab/Benchmark2`. The older `bench2/CraigInv/run_all.m` targets a single legacy example. The other comparison methods use archived runs. Their original entry points can require local path edits, external solvers or manual notebook evaluation. Run historical drivers only in a working copy because some write results beside the source files.
 
-3. Run the main execution script to generate the invariants:
-   
-       run_all
+## Benchmarks and attribution
 
-4. **Post-Verification:** Once the invariants are generated, execute the verification script to validate the results:
-   
-       verify
+The masked input declarations follow [Wu et al., invSDP](https://github.com/EcstasyH/invSDP/tree/ae724b11a7d4365b8e7de4831d9da0763fd6985e/benchmarks/masked). The [input file](matlab/Benchmark2/source-18.json) records the source URL and SHA-256 for each case. External comparison tools include [PolySynth](https://github.com/hitarths/polysynth) and [LaM4Inv](https://github.com/SoftWiser-group/LaM4Inv).
 
-
-### 2. Mathematica-based Baseline
-**(BCDC)**
-
-**Execution Steps:**
-
-1. Open Wolfram Mathematica.
-2. Navigate to the BCDC directory and open the notebook file: `BCDC.nb`.
-3. Click **Evaluation** -> **Evaluate Notebook** (or simply click **Run**) to execute all cells and obtain the benchmark results.
-
-
-### 3. External Baselines
-**(PolySynth and LaM4Inv)**
-
-For these state-of-the-art tools, we utilize their official implementations alongside our standardized benchmark suite.
-
-* **PolySynth:**
-  * Please download and install the official tool from the [PolySynth GitHub Repository](https://github.com/hitarths/polysynth).
-  * We have provided a dedicated set of formatted benchmarks and specific execution instructions. Please refer to the detailed guide in our [`polysynth_benchmark/README.md`](./path_to_your_polysynth_readme.md) directory to prepare the environment and run these tests.
-
-* **LaM4Inv:**
-  * Access the official repository at the [SoftWiser-group/LaM4Inv GitHub](https://github.com/SoftWiser-group/LaM4Inv) to download and configure the package.
-  * Once the environment is set up, directly feed our provided benchmark suite into their pipeline to reproduce the baseline comparison.
-
----
-
-## 📊 Expected Output
-
-*The execution scripts will output the invariant generation time and verification status for each benchmark. Please refer to the paper for the detailed baseline comparison data.*
-
-
+See [LICENSE](LICENSE) for the original project license. Third-party tools and materials retain their respective terms. Install the proprietary software and configure licenses locally.

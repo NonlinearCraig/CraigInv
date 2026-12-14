@@ -1,0 +1,5 @@
+*.m text eol=lf
+*.wls text eol=lf
+*.ps1 text eol=lf
+*.json -text
+*.md text eol=lf

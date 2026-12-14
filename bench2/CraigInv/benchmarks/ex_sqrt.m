@@ -20,13 +20,11 @@ d_neg=2;
 
 %guard condition
 
-guard= [1];
+guard = n - su; % Continue while su <= n. Exit when su > n.
 
 %loop condition
 
-loop_cond = [   
-    n-su
-];
+loop_cond = 1;
 
 
 % while body

@@ -114,104 +114,104 @@ Elapsed time is 22.602922 seconds.
 iter:7
 inv_poly is:
 183.479101162+0.00495215934134*r-0.0152895559931*w+60.1856596625*r^2+0.595440128996*r*w+60.2159600739*w^2
-{Operation terminated by user during <a href="matlab:matlab.internal.language.introspective.errorDocCallback('sdpvar/mtimes')" style="font-weight:bold"> * </a>
+{Operation terminated by user during  * 
 
 
-In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('sdpvar/mtimes', 'D:\Program Files\MATLAB\package\YALMIP-master\@sdpvar\mtimes.m', 41)" style="font-weight:bold"> * </a> (<a href="matlab: opentoline('D:\Program Files\MATLAB\package\YALMIP-master\@sdpvar\mtimes.m',41,0)">line 41</a>)
+In  *  (line 41)
         Z = (Y'*X')'; % Optimized for this order (few variables * many variables)
 
-In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('CraigPrajna1>SOSnew', 'C:\Users\zhaoy\Desktop\CraigInv-main\ablation\benchmark2\CraigPrajna\CraigPrajna1.m', 237)" style="font-weight:bold">CraigPrajna1>SOSnew</a> (<a href="matlab: opentoline('C:\Users\zhaoy\Desktop\CraigInv-main\ablation\benchmark2\CraigPrajna\CraigPrajna1.m',237,0)">line 237</a>)
+In CraigPrajna1>SOSnew (line 237)
         sum = sum + delta_cell{tail} * pre_list(i);
 
-In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('CraigPrajna1', 'C:\Users\zhaoy\Desktop\CraigInv-main\ablation\benchmark2\CraigPrajna\CraigPrajna1.m', 101)" style="font-weight:bold">CraigPrajna1</a> (<a href="matlab: opentoline('C:\Users\zhaoy\Desktop\CraigInv-main\ablation\benchmark2\CraigPrajna\CraigPrajna1.m',101,0)">line 101</a>)
+In CraigPrajna1 (line 101)
         sdp_cons = SOSnew([prelist{i},x_bound],ht_y, sdp_cons,0,wi_deg);
 
-In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_all', 'C:\Users\zhaoy\Desktop\CraigInv-main\ablation\benchmark2\CraigPrajna\run_all.m', 16)" style="font-weight:bold">run_all</a> (<a href="matlab: opentoline('C:\Users\zhaoy\Desktop\CraigInv-main\ablation\benchmark2\CraigPrajna\run_all.m',16,0)">line 16</a>)
+In run_all (line 16)
         CraigPrajna1(benchmarks(i))
 } 
 run_all
-{Error using <a href="matlab:matlab.internal.language.introspective.errorDocCallback('cd')" style="font-weight:bold">cd</a>
+{Error using cd
 Unable to change current folder to
-'C:\Users\zhaoy\Desktop\CraigInv-main\ablation\benchmark2\CraigInv\CraigInv\benchmarks2\CraigInv\benchmarks' (Name is
+'./ablation\benchmark2\CraigInv\CraigInv\benchmarks2\CraigInv\benchmarks' (Name is
 nonexistent or not a folder).
 
-Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_all', 'C:\Users\zhaoy\Desktop\CraigInv-main\ablation\benchmark2\CraigInv\run_all.m', 5)" style="font-weight:bold">run_all</a> (<a href="matlab: opentoline('C:\Users\zhaoy\Desktop\CraigInv-main\ablation\benchmark2\CraigInv\run_all.m',5,0)">line 5</a>)
+Error in run_all (line 5)
     cd(path);
 } 
 run_all
 [Warning: Escaped character '\U' is not valid. See 'doc sprintf' for supported special characters.] 
-[> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_all', 'C:\Users\zhaoy\Desktop\CraigInv-main\ablation\benchmark2\CraigInv\run_all.m', 9)" style="font-weight:bold">run_all</a> (<a href="matlab: opentoline('C:\Users\zhaoy\Desktop\CraigInv-main\ablation\benchmark2\CraigInv\run_all.m',9,0)">line 9</a>)] 
+[> In run_all (line 9)] 
 C:========fermat2========
 benchmark is fermat2
 Elapsed time is 0.468784 seconds.
 A feasible initial solution is found.
 {Unrecognized function or variable 'a'.
 
-Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('algorithm', 'C:\Users\zhaoy\Desktop\CraigInv-main\ablation\benchmark2\CraigInv\algorithm.m', 46)" style="font-weight:bold">algorithm</a> (<a href="matlab: opentoline('C:\Users\zhaoy\Desktop\CraigInv-main\ablation\benchmark2\CraigInv\algorithm.m',46,0)">line 46</a>)
+Error in algorithm (line 46)
     p_val = double(a);
 
-Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_all', 'C:\Users\zhaoy\Desktop\CraigInv-main\ablation\benchmark2\CraigInv\run_all.m', 15)" style="font-weight:bold">run_all</a> (<a href="matlab: opentoline('C:\Users\zhaoy\Desktop\CraigInv-main\ablation\benchmark2\CraigInv\run_all.m',15,0)">line 15</a>)
+Error in run_all (line 15)
         algorithm(benchmarks(i))
 } 
-opentoline('C:\Users\zhaoy\Desktop\CraigInv-main\ablation\benchmark2\CraigInv\algorithm.m',46,0)
+opentoline('./ablation\benchmark2\CraigInv\algorithm.m',46,0)
 run_all
 [Warning: Escaped character '\U' is not valid. See 'doc sprintf' for supported special characters.] 
-[> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_all', 'C:\Users\zhaoy\Desktop\CraigInv-main\ablation\benchmark2\CraigInv\run_all.m', 9)" style="font-weight:bold">run_all</a> (<a href="matlab: opentoline('C:\Users\zhaoy\Desktop\CraigInv-main\ablation\benchmark2\CraigInv\run_all.m',9,0)">line 9</a>)] 
+[> In run_all (line 9)] 
 C:========fermat2========
 benchmark is fermat2
 Elapsed time is 0.309870 seconds.
 A feasible initial solution is found.
 {Unrecognized function or variable 'h_x'.
 
-Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('algorithm', 'C:\Users\zhaoy\Desktop\CraigInv-main\ablation\benchmark2\CraigInv\algorithm.m', 52)" style="font-weight:bold">algorithm</a> (<a href="matlab: opentoline('C:\Users\zhaoy\Desktop\CraigInv-main\ablation\benchmark2\CraigInv\algorithm.m',52,0)">line 52</a>)
+Error in algorithm (line 52)
     h_0=replace(h_x,a,p_val);
 
-Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_all', 'C:\Users\zhaoy\Desktop\CraigInv-main\ablation\benchmark2\CraigInv\run_all.m', 15)" style="font-weight:bold">run_all</a> (<a href="matlab: opentoline('C:\Users\zhaoy\Desktop\CraigInv-main\ablation\benchmark2\CraigInv\run_all.m',15,0)">line 15</a>)
+Error in run_all (line 15)
         algorithm(benchmarks(i))
 } 
-opentoline('C:\Users\zhaoy\Desktop\CraigInv-main\ablation\benchmark2\CraigInv\algorithm.m',52,0)
+opentoline('./ablation\benchmark2\CraigInv\algorithm.m',52,0)
 run_all
 [Warning: Escaped character '\U' is not valid. See 'doc sprintf' for supported special characters.] 
-[> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_all', 'C:\Users\zhaoy\Desktop\CraigInv-main\ablation\benchmark2\CraigInv\run_all.m', 9)" style="font-weight:bold">run_all</a> (<a href="matlab: opentoline('C:\Users\zhaoy\Desktop\CraigInv-main\ablation\benchmark2\CraigInv\run_all.m',9,0)">line 9</a>)] 
+[> In run_all (line 9)] 
 C:========fermat2========
 benchmark is fermat2
 Elapsed time is 0.302480 seconds.
 A feasible initial solution is found.
 {Unrecognized function or variable 'h_x'.
 
-Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('algorithm', 'C:\Users\zhaoy\Desktop\CraigInv-main\ablation\benchmark2\CraigInv\algorithm.m', 52)" style="font-weight:bold">algorithm</a> (<a href="matlab: opentoline('C:\Users\zhaoy\Desktop\CraigInv-main\ablation\benchmark2\CraigInv\algorithm.m',52,0)">line 52</a>)
+Error in algorithm (line 52)
     h_0=replace(h_x,coef,p_val);
 
-Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_all', 'C:\Users\zhaoy\Desktop\CraigInv-main\ablation\benchmark2\CraigInv\run_all.m', 15)" style="font-weight:bold">run_all</a> (<a href="matlab: opentoline('C:\Users\zhaoy\Desktop\CraigInv-main\ablation\benchmark2\CraigInv\run_all.m',15,0)">line 15</a>)
+Error in run_all (line 15)
         algorithm(benchmarks(i))
 } 
-opentoline('C:\Users\zhaoy\Desktop\CraigInv-main\ablation\benchmark2\CraigInv\algorithm.m',52,0)
+opentoline('./ablation\benchmark2\CraigInv\algorithm.m',52,0)
 algorithm
 {Not enough input arguments.
 
-Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('algorithm', 'C:\Users\zhaoy\Desktop\CraigInv-main\ablation\benchmark2\CraigInv\algorithm.m', 3)" style="font-weight:bold">algorithm</a> (<a href="matlab: opentoline('C:\Users\zhaoy\Desktop\CraigInv-main\ablation\benchmark2\CraigInv\algorithm.m',3,0)">line 3</a>)
+Error in algorithm (line 3)
 run(strcat(benchmark,'.m'))
 } 
 run_all
 [Warning: Escaped character '\U' is not valid. See 'doc sprintf' for supported special characters.] 
-[> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_all', 'C:\Users\zhaoy\Desktop\CraigInv-main\ablation\benchmark2\CraigInv\run_all.m', 9)" style="font-weight:bold">run_all</a> (<a href="matlab: opentoline('C:\Users\zhaoy\Desktop\CraigInv-main\ablation\benchmark2\CraigInv\run_all.m',9,0)">line 9</a>)] 
+[> In run_all (line 9)] 
 C:========fermat2========
 benchmark is fermat2
 Elapsed time is 0.318269 seconds.
 A feasible initial solution is found.
-{Error using <a href="matlab:matlab.internal.language.introspective.errorDocCallback('fprintf')" style="font-weight:bold">fprintf</a>
+{Error using fprintf
 Invalid file identifier. Use fopen to generate a valid file identifier.
 
-Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('algorithm', 'C:\Users\zhaoy\Desktop\CraigInv-main\ablation\benchmark2\CraigInv\algorithm.m', 56)" style="font-weight:bold">algorithm</a> (<a href="matlab: opentoline('C:\Users\zhaoy\Desktop\CraigInv-main\ablation\benchmark2\CraigInv\algorithm.m',56,0)">line 56</a>)
+Error in algorithm (line 56)
     fprintf(fileID, 'elapsedtime\n%.2f\n', elapsedTime);
 
-Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_all', 'C:\Users\zhaoy\Desktop\CraigInv-main\ablation\benchmark2\CraigInv\run_all.m', 15)" style="font-weight:bold">run_all</a> (<a href="matlab: opentoline('C:\Users\zhaoy\Desktop\CraigInv-main\ablation\benchmark2\CraigInv\run_all.m',15,0)">line 15</a>)
+Error in run_all (line 15)
         algorithm(benchmarks(i))
 } 
-opentoline('C:\Users\zhaoy\Desktop\CraigInv-main\ablation\benchmark2\CraigInv\algorithm.m',56,0)
+opentoline('./ablation\benchmark2\CraigInv\algorithm.m',56,0)
 run_all
 [Warning: Escaped character '\U' is not valid. See 'doc sprintf' for supported special characters.] 
-[> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_all', 'C:\Users\zhaoy\Desktop\CraigInv-main\ablation\benchmark2\CraigInv\run_all.m', 9)" style="font-weight:bold">run_all</a> (<a href="matlab: opentoline('C:\Users\zhaoy\Desktop\CraigInv-main\ablation\benchmark2\CraigInv\run_all.m',9,0)">line 9</a>)] 
+[> In run_all (line 9)] 
 C:========fermat2========
 benchmark is fermat2
 Elapsed time is 0.308148 seconds.
@@ -222,16 +222,16 @@ Elapsed time is 1.224439 seconds.
 9.6124706841+45.1752098996*n
 {Unrecognized function or variable 'TOLERANCE'.
 
-Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('algorithm', 'C:\Users\zhaoy\Desktop\CraigInv-main\ablation\benchmark2\CraigInv\algorithm.m', 155)" style="font-weight:bold">algorithm</a> (<a href="matlab: opentoline('C:\Users\zhaoy\Desktop\CraigInv-main\ablation\benchmark2\CraigInv\algorithm.m',155,0)">line 155</a>)
+Error in algorithm (line 155)
     if lam < TOLERANCE && max_abs_p>1
 
-Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_all', 'C:\Users\zhaoy\Desktop\CraigInv-main\ablation\benchmark2\CraigInv\run_all.m', 15)" style="font-weight:bold">run_all</a> (<a href="matlab: opentoline('C:\Users\zhaoy\Desktop\CraigInv-main\ablation\benchmark2\CraigInv\run_all.m',15,0)">line 15</a>)
+Error in run_all (line 15)
         algorithm(benchmarks(i))
 } 
-opentoline('C:\Users\zhaoy\Desktop\CraigInv-main\ablation\benchmark2\CraigInv\algorithm.m',155,0)
+opentoline('./ablation\benchmark2\CraigInv\algorithm.m',155,0)
 run_all
 [Warning: Escaped character '\U' is not valid. See 'doc sprintf' for supported special characters.] 
-[> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_all', 'C:\Users\zhaoy\Desktop\CraigInv-main\ablation\benchmark2\CraigInv\run_all.m', 9)" style="font-weight:bold">run_all</a> (<a href="matlab: opentoline('C:\Users\zhaoy\Desktop\CraigInv-main\ablation\benchmark2\CraigInv\run_all.m',9,0)">line 9</a>)] 
+[> In run_all (line 9)] 
 C:========fermat2========
 benchmark is fermat2
 Elapsed time is 0.327148 seconds.
@@ -489,32 +489,32 @@ Elapsed time is 3.440317 seconds.
 ------------------
 ========euclidex2========
 benchmark is euclidex2
-{Error using <a href="matlab:matlab.internal.language.introspective.errorDocCallback('sdpvar/vertcat')" style="font-weight:bold">sdpvar/vertcat</a>
+{Error using sdpvar/vertcat
 All rows in the bracketed expression must have the same number of columns.
 
-Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('algorithm>SOSnew', 'C:\Users\zhaoy\Desktop\CraigInv-main\ablation\benchmark2\CraigInv\algorithm.m', 249)" style="font-weight:bold">algorithm>SOSnew</a> (<a href="matlab: opentoline('C:\Users\zhaoy\Desktop\CraigInv-main\ablation\benchmark2\CraigInv\algorithm.m',249,0)">line 249</a>)
+Error in algorithm>SOSnew (line 249)
         sdp_var = [sdp_var; delta_coef_cell{tail}];
 
-Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('algorithm', 'C:\Users\zhaoy\Desktop\CraigInv-main\ablation\benchmark2\CraigInv\algorithm.m', 18)" style="font-weight:bold">algorithm</a> (<a href="matlab: opentoline('C:\Users\zhaoy\Desktop\CraigInv-main\ablation\benchmark2\CraigInv\algorithm.m',18,0)">line 18</a>)
+Error in algorithm (line 18)
     sdp_cons = SOSnew([prelist{i},x_bound],inv_ineq, sdp_cons,0,wi_deg);
 
-Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_all', 'C:\Users\zhaoy\Desktop\CraigInv-main\ablation\benchmark2\CraigInv\run_all.m', 15)" style="font-weight:bold">run_all</a> (<a href="matlab: opentoline('C:\Users\zhaoy\Desktop\CraigInv-main\ablation\benchmark2\CraigInv\run_all.m',15,0)">line 15</a>)
+Error in run_all (line 15)
         algorithm(benchmarks(i))
 } 
 run_all
 [Warning: Escaped character '\U' is not valid. See 'doc sprintf' for supported special characters.] 
-[> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_all', 'C:\Users\zhaoy\Desktop\CraigInv-main\ablation\benchmark2\CraigInv\run_all.m', 9)" style="font-weight:bold">run_all</a> (<a href="matlab: opentoline('C:\Users\zhaoy\Desktop\CraigInv-main\ablation\benchmark2\CraigInv\run_all.m',9,0)">line 9</a>)] 
+[> In run_all (line 9)] 
 C:========euclidex2========
 benchmark is euclidex2
-{Error using <a href="matlab:matlab.internal.language.introspective.errorDocCallback('sdpvar/vertcat')" style="font-weight:bold">sdpvar/vertcat</a>
+{Error using sdpvar/vertcat
 All rows in the bracketed expression must have the same number of columns.
 
-Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('algorithm>SOSnew', 'C:\Users\zhaoy\Desktop\CraigInv-main\ablation\benchmark2\CraigInv\algorithm.m', 249)" style="font-weight:bold">algorithm>SOSnew</a> (<a href="matlab: opentoline('C:\Users\zhaoy\Desktop\CraigInv-main\ablation\benchmark2\CraigInv\algorithm.m',249,0)">line 249</a>)
+Error in algorithm>SOSnew (line 249)
         sdp_var = [sdp_var; delta_coef_cell{tail}];
 
-Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('algorithm', 'C:\Users\zhaoy\Desktop\CraigInv-main\ablation\benchmark2\CraigInv\algorithm.m', 18)" style="font-weight:bold">algorithm</a> (<a href="matlab: opentoline('C:\Users\zhaoy\Desktop\CraigInv-main\ablation\benchmark2\CraigInv\algorithm.m',18,0)">line 18</a>)
+Error in algorithm (line 18)
     sdp_cons = SOSnew([prelist{i},x_bound],inv_ineq, sdp_cons,0,wi_deg);
 
-Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_all', 'C:\Users\zhaoy\Desktop\CraigInv-main\ablation\benchmark2\CraigInv\run_all.m', 16)" style="font-weight:bold">run_all</a> (<a href="matlab: opentoline('C:\Users\zhaoy\Desktop\CraigInv-main\ablation\benchmark2\CraigInv\run_all.m',16,0)">line 16</a>)
+Error in run_all (line 16)
         algorithm(benchmarks(i))
 } 

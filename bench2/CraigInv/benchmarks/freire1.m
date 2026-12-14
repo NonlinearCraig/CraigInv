@@ -23,12 +23,11 @@ d_neg=2;
 
 %guard condition
 
-guard= [1];
+guard = x - r; % Continue while x >= r over the reals.
 
 %loop condition
 
-loop_cond = [x-r-1
-];
+loop_cond = 1;
 
 
 % while body
