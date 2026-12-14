@@ -31,7 +31,7 @@ log.inputSHA256=sha;
 log.driverSHA256=fingerprint(fullfile(root,'run_benchmark.m'));
 log.solverSHA256=fingerprint(fullfile(root,'craig_solve.m'));
 log.method='CraigInv / masked / GramSOS';
-log.depth=1; log.iterationCap=8; log.synthesisBudget=90;
+log.depth=0; log.iterationCap=8; log.synthesisBudget=600;
 log.results=cell(numel(cases),1);
 for j=1:numel(cases)
     c=cases(j);

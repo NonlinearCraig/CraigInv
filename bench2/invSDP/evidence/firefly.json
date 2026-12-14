@@ -1,0 +1,19 @@
+{
+  "id": "firefly",
+  "synthesisSeconds": 6.7092058,
+  "solverSeconds": 0.3040041,
+  "modelSeconds": 3.598995900000002,
+  "problem": 0,
+  "solverInfo": "Successfully solved (MOSEK-SDP)",
+  "degree": 1,
+  "sosDegree": 2,
+  "coefficientCount": 5,
+  "status": "candidate",
+  "rawCoefficients": [
+    7.5272299447987862E-10,
+    0.99999999504195713,
+    0.99999999473958923,
+    0.99999999477339929,
+    0.99999999481583968
+  ]
+}

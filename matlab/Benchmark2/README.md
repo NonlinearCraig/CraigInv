@@ -2,7 +2,7 @@
 
 [中文说明](README.zh-CN.md) · [Candidate invariants and timings](Results.md) · [Table reproduction](../../reproduction/README.md)
 
-MATLAB synthesizes candidate invariants. A separate Wolfram kernel reconstructs them as rational polynomials and checks them over the reals. The main and ablation runs use the same settings in separate processes. Each archived run verified 18 of 18 instances, with 12 initial successes and six instances requiring one refinement.
+MATLAB synthesizes candidate invariants. A separate Wolfram kernel reconstructs them as rational polynomials and checks them over the reals. The main and ablation runs use the same settings in separate processes. Each archived run verified 18 of 18 instances, with four initial successes and fourteen instances requiring one refinement.
 
 ## Setup
 
@@ -31,12 +31,14 @@ wolframscript -file Verify.wls evidence/main main-recheck.json
 wolframscript -file Verify.wls evidence/ablation ablation-recheck.json
 ```
 
-The verifier checks the input and MATLAB source hashes, the program order, template and coefficient layout, and the final trace entries. It then issues 18 initiation, 53 branch preservation and 18 exit queries. For each query, `unsat` means that no counterexample exists. Auxiliary checks, including initial feasibility, are reported separately. Preserve the original line endings of the source files and JSON logs. After editing the solver, generate new candidates before verifying.
+The verifier checks the input and MATLAB source hashes, the program order, template and coefficient layout, and the final trace entries. It then issues 18 initiation, 53 branch preservation and 18 exit queries. For each query, `unsat` means that no counterexample exists. Auxiliary checks, including initial feasibility, are reported separately. The verifier requires the same driver, solver and 600-second profile. Keep their line endings intact.
 
 ## Method and inputs
 
 [Input declarations](source-18.json) come from the first 18 entries of the [invSDP masked suite](https://github.com/EcstasyH/invSDP/tree/ae724b11a7d4365b8e7de4831d9da0763fd6985e/benchmarks/masked). Each `*_le` list is a conjunction of polynomial inequalities with right-hand side zero. Branch updates are simultaneous. A true postcondition still requires initiation and inductiveness. Template choices and the side conditions for `sqrt` and `wensley` are specified in [craig_solve.m](craig_solve.m) and checked independently by [Verify.wls](Verify.wls).
 
-Each equation `z = P(y)` is represented by a pair of non-strict inequalities with shared coefficients. Initialization uses linear constraints on the initial states and one-step images. Refinement alternates multiplier and coefficient optimization using Gram matrices. The synthesis limits are 90 seconds and eight iterations per instance. A numerical residual can stop refinement. Only the exact verifier can certify a result.
+Initialization at `r = 0` uses precondition coverage and exit separation. Each graph equation `z = P(y)` represents two non-strict inequalities with shared coefficients. Branch updates enter after initialization. Each refinement first fits branch multipliers, then polynomial coefficients. In the fixed-multiplier step, a missing coefficient may be set to zero only if its column is identically zero in all initialization and branch constraints. This occurred once, on `readerswriters`.
+
+Both archived runs used a 600-second synthesis limit and at most eight refinement iterations per instance. The A1 query records one-step coverage as a diagnostic. OnlyCraig requires initiation, preservation on every branch and exit. The exact checks of the final candidate remain mandatory.
 
 The synthesis timer covers per-instance processing, model construction, solving and rational reconstruction. The final verification timer covers the primary queries and candidate reconstruction. Process startup, shared input loading, license checks, logging and auxiliary audits are excluded. Runtimes can vary between machines.

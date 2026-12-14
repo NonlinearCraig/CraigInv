@@ -1,0 +1,21 @@
+{
+  "id": "petter",
+  "synthesisSeconds": 0.4552757,
+  "solverSeconds": 0.01889,
+  "modelSeconds": 0.15910999999999728,
+  "problem": 0,
+  "solverInfo": "Successfully solved (MOSEK-SDP)",
+  "degree": 6,
+  "sosDegree": 6,
+  "coefficientCount": 7,
+  "status": "candidate",
+  "rawCoefficients": [
+    1.8843308303080665E-10,
+    1.3759600646218745E-8,
+    -0.083333387092495881,
+    1.1651959812547726E-8,
+    0.41666669759165653,
+    -0.50000001124689464,
+    0.166666665583634
+  ]
+}

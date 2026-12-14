@@ -1,0 +1,12 @@
+{
+  "id": "wensley",
+  "synthesisSeconds": 1.5517245,
+  "solverSeconds": 0.0037237,
+  "modelSeconds": 0.56027630000000006,
+  "problem": 2,
+  "solverInfo": "Unbounded objective function (<a href=\"yalmip.github.io/debuggingunbounded\">learn to debug</a>) (MOSEK-SDP)",
+  "degree": 2,
+  "sosDegree": 2,
+  "coefficientCount": 42,
+  "status": "no_candidate"
+}

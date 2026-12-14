@@ -14,21 +14,21 @@ Benchmark,Instance,Iter,CraigInv,PolySynth,invSDP,BCDC,Prajna,LaM4Inv
 1,basin,6,2.21 (2.69),TO,NF,INC,INC,NF
 1,lyapunov,3,2.73 (47.76),TO,TO,INC,INC,TO
 1,motivate,1,0.98 (7.48),TO,TO,INC,7.52 (12.75),TO
-2,z3sqrt,0,0.02 (0.02),TO,NF,TO,INC,NF
-2,cohendiv,0,0.02 (0.03),1.13,NF,TO,INC,23.13
-2,berkeley,1,1.81 (1.86),10.29,TO,TO,0.74 (0.76),NF
-2,euclidex2,1,0.41 (0.42),TO,NF,TO,INC,279.44
-2,cohencu,1,0.61 (0.62),TO,NF,TO,4.19 (4.74),131.91
-2,fermat2,1,0.16 (0.16),0.51,NF,TO,INC,71.70
-2,firefly,0,0.04 (0.05),TO,NF,TO,0.88 (3.33),NF
-2,mannadiv,0,0.02 (0.03),0.50,NF,TO,INC,NF
-2,freire1,0,0.02 (0.03),TO,NF,TO,0.54 (0.85),NF
-2,freire2,0,0.05 (0.06),25.39,NF,TO,6.74 (7.21),NF
-2,illinois,0,0.03 (0.04),14.69,NF,TO,1.01 (2.10),NF
-2,lcm,0,0.03 (0.04),0.91,TO,TO,INC,77.23
-2,wensely,0,0.03 (0.51),TO,TO,TO,INC,NF
-2,mesi,0,0.01 (0.02),8.32,NF,TO,INC,15.92
-2,moesi,0,0.02 (0.02),10.52,TO,TO,INC,15.67
-2,petter,1,0.11 (0.11),0.59,NF,83.35 (83.46),3.07 (3.18),NF
-2,readerwriter,0,0.03 (0.04),8.84,TO,TO,INC,28.05
-2,ex_sqrt,1,0.11 (0.11),TO,NF,TO,INC,NF
+2,z3sqrt,0,0.02 (0.02),TO,0.82 (0.82),TO,INC,NF
+2,cohendiv,1,0.36 (0.36),1.13,1.31 (1.31),TO,INC,23.13
+2,berkeley,1,1.76 (1.81),10.29,9.74 (9.80),TO,0.74 (0.76),NF
+2,euclidex2,1,0.16 (0.17),TO,2.03 (2.04),TO,INC,279.44
+2,cohencu,1,0.61 (0.61),TO,INC,TO,4.19 (4.74),131.91
+2,fermat2,1,0.17 (0.17),0.51,0.72 (0.73),TO,INC,71.70
+2,firefly,1,0.20 (0.20),TO,6.71 (6.72),TO,0.88 (3.33),NF
+2,mannadiv,1,0.10 (0.10),0.50,0.70 (0.70),TO,INC,NF
+2,freire1,0,0.02 (0.03),TO,0.41 (0.41),TO,0.54 (0.85),NF
+2,freire2,0,0.05 (0.05),N/A,NS,TO,6.74 (7.21),NF
+2,illinois,1,0.23 (0.24),14.69,10.22 (10.23),TO,1.01 (2.10),NF
+2,lcm,0,0.02 (0.03),0.91,0.76 (0.76),TO,INC,77.23
+2,wensely,1,0.13 (0.67),TO,NS,TO,INC,NF
+2,mesi,1,0.11 (0.11),8.32,2.57 (2.58),TO,INC,15.92
+2,moesi,1,0.13 (0.14),10.52,5.64 (5.65),TO,INC,15.67
+2,petter,1,0.10 (0.10),0.59,0.46 (0.46),83.35 (83.46),3.07 (3.18),NF
+2,readerwriter,1,0.14 (0.15),8.84,2.46 (2.48),TO,INC,28.05
+2,ex_sqrt,1,0.11 (0.12),TO,NS,TO,INC,N/A

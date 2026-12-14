@@ -1,0 +1,20 @@
+{
+  "id": "moesi",
+  "synthesisSeconds": 5.6395118,
+  "solverSeconds": 0.2643926,
+  "modelSeconds": 2.8976073999999992,
+  "problem": 0,
+  "solverInfo": "Successfully solved (MOSEK-SDP)",
+  "degree": 1,
+  "sosDegree": 2,
+  "coefficientCount": 6,
+  "status": "candidate",
+  "rawCoefficients": [
+    -7.976338576237538E-9,
+    0.99999998683938651,
+    0.99999998688747449,
+    0.99999998693068293,
+    0.99999998697007375,
+    0.9999999870596048
+  ]
+}

@@ -1,0 +1,19 @@
+basin {unsat, unsat, unsat}
+bound {unsat, unsat, unsat}
+bound2 {unsat, unsat, unsat}
+car {unsat, unsat, unsat}
+cav13_1 {unsat, unsat, unsat}
+cav13_2 {unsat, unsat, unsat}
+circuit {unsat, unsat, unsat}
+contrived {unsat, unsat, unsat}
+deter {unsat, unsat, unsat}
+discrete {unsat, unsat, unsat}
+logistic {unsat, unsat, unsat}
+motivate {unsat, unsat, sat}
+motivate with 10 - x1 >= 0 && 10 + x1 >= 0 && 10 + x2 >= 0 && 10 - x2 >= 0 && 10 - x3 >= 0 && 10 + x3 >= 0 {unsat, sat, unsat}
+motivate with x3 <= 12 {unsat, unsat, sat}
+one-step box guard and post unsat
+outside witness {2025481279996829/50000000000000, False, False, False}
+transcend {unsat, unsat, unsat}
+unicycle {unsat, unsat, unsat}
+lyapunov {unsat, unsat, unsat}

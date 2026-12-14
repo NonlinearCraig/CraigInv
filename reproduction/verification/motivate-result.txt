@@ -1,0 +1,6 @@
+box witness {110787462318921/12500000000000, True, True, {18/5, 1/2, 52/5}}
+motivate {unsat, unsat, sat}
+motivate with -10 <= x3 <= 12 && -10 <= x1 <= 10 && -10 <= x2 <= 10 {unsat, unsat, unsat}
+motivate with -12 <= x1 <= 12 && -12 <= x2 <= 12 && -12 <= x3 <= 12 {unsat, unsat, unsat}
+one-step box guard and post unsat
+outside witness {2025481279996829/50000000000000, False, False, False}

@@ -1,0 +1,581 @@
+{
+  "status": "discussion_draft",
+  "commit": "ae724b11a7d4365b8e7de4831d9da0763fd6985e",
+  "selection": "run_all.m masked list entries 1-18, excluding the 7 sumpower entries",
+  "number_system": "real",
+  "predicate_convention": "All *_le lists are conjunctions of terms <= 0. Updates use state order. NS retains source declarations only. No final task is assigned to NS.",
+  "cases": [
+    {
+      "id": "berkeley",
+      "project_id": "berkeley",
+      "source": "https://github.com/EcstasyH/invSDP/blob/ae724b11a7d4365b8e7de4831d9da0763fd6985e/benchmarks/masked/ex_berkeley.m",
+      "sha256": "d7fe901446d8397ea5fd383cf6609173977b40e43c7e8e517a4f71e7f06e68c3",
+      "paper_mask": "listed",
+      "state": ["vu", "ve", "vn", "vi", "vt"],
+      "pre_le": ["vu", "-vu", "ve", "-ve", "vn", "-vn", "vt-vi", "vi-vt", "-vi"],
+      "loop_le": ["-1"],
+      "branches": [
+        {
+          "when_le": ["1-vi"],
+          "next": ["vu+1", "0", "vn+ve", "vi-1", "vt"]
+        },
+        {
+          "when_le": ["1-vi"],
+          "next": ["0", "1", "0", "vi+ve+vn+vu-1", "vt"]
+        },
+        {
+          "when_le": ["1-vn"],
+          "next": ["0", "ve+1", "0", "vi+vn+vu-1", "vt"]
+        },
+        {
+          "when_le": ["1-vu"],
+          "next": ["0", "ve+1", "0", "vi+vn+vu-1", "vt"]
+        }
+      ],
+      "post_le": ["-1"],
+      "file_template": {
+        "y": ["vu", "ve", "vn", "vi"],
+        "z": ["vt"],
+        "degree": 1,
+        "coefficient_count": 5,
+        "known_le": ["-vi", "-ve", "-vn", "-vu"]
+      }
+    },
+    {
+      "id": "cohencu",
+      "project_id": "cohencu",
+      "source": "https://github.com/EcstasyH/invSDP/blob/ae724b11a7d4365b8e7de4831d9da0763fd6985e/benchmarks/masked/ex_cohencu.m",
+      "sha256": "43baffe8f053171d81ea24e08764f4fcc6b0b110be45c07a6660fa2ea3c35e11",
+      "paper_mask": "listed",
+      "state": ["n", "x", "y", "z"],
+      "pre_le": ["n", "-n", "x", "-x", "1-y", "y-1", "z-6", "6-z"],
+      "loop_le": ["-1"],
+      "branches": [
+        {
+          "when_le": ["-1"],
+          "next": ["n+1", "x+y", "y+z", "z+6"]
+        }
+      ],
+      "post_le": ["-1"],
+      "file_template": {
+        "y": ["n"],
+        "z": ["x", "y", "z"],
+        "degree": 3,
+        "coefficient_count": 12,
+        "known_le": []
+      }
+    },
+    {
+      "id": "cohendiv",
+      "project_id": "cohendiv",
+      "source": "https://github.com/EcstasyH/invSDP/blob/ae724b11a7d4365b8e7de4831d9da0763fd6985e/benchmarks/masked/ex_cohendiv.m",
+      "sha256": "1d73d3f8ca293a249f0ffc5c6fbcb22a3402c30969767577667502a56c01437d",
+      "paper_mask": "listed",
+      "state": ["vy", "vd", "vr", "vq", "vx"],
+      "pre_le": ["vr-vx", "vx-vr", "vq-0", "0-vq"],
+      "loop_le": ["vy-vr"],
+      "branches": [
+        {
+          "when_le": ["-1"],
+          "next": ["vy", "vd", "vr-vy*vd", "vq+vd", "vx"]
+        }
+      ],
+      "post_le": ["-1"],
+      "file_template": {
+        "y": ["vy", "vd", "vr", "vq"],
+        "z": ["vx"],
+        "degree": 2,
+        "coefficient_count": 15,
+        "known_le": []
+      }
+    },
+    {
+      "id": "euclidex2",
+      "project_id": "euclidex2",
+      "source": "https://github.com/EcstasyH/invSDP/blob/ae724b11a7d4365b8e7de4831d9da0763fd6985e/benchmarks/masked/ex_euclidex2.m",
+      "sha256": "e8d6fa81562a5467207fc07c2ecb9ecdd16265bdc2036785aec1e5a2fcbb56d4",
+      "paper_mask": "listed",
+      "state": ["vx", "vy", "vp", "vq", "vr", "vs", "va", "vb"],
+      "pre_le": ["va-vx", "vx-va", "vy-vb", "vb-vy", "vp-1", "1-vp", "vq", "-vq", "vr", "-vr", "1-vs", "vs-1"],
+      "loop_le": ["-1"],
+      "branches": [
+        {
+          "when_le": ["vb-va"],
+          "next": ["vx", "vy", "vp-vq", "vq", "vr-vs", "vs", "va-vb", "vb"]
+        },
+        {
+          "when_le": ["va-vb"],
+          "next": ["vx", "vy", "vp", "vq-vp", "vr", "vs-vr", "va", "vb-va"]
+        }
+      ],
+      "post_le": ["-1"],
+      "file_template": {
+        "y": ["vx", "vy", "vp", "vq", "vr", "vs"],
+        "z": ["va", "vb"],
+        "degree": 2,
+        "coefficient_count": 56,
+        "known_le": []
+      }
+    },
+    {
+      "id": "fermat2",
+      "project_id": "fermat2",
+      "source": "https://github.com/EcstasyH/invSDP/blob/ae724b11a7d4365b8e7de4831d9da0763fd6985e/benchmarks/masked/ex_fermat2.m",
+      "sha256": "e44f6d4f89bb92757ba0e48f45eb2f8af555b2d45087d90a416b5f2445e7b49d",
+      "paper_mask": "listed",
+      "state": ["rr", "u", "v", "r", "n"],
+      "pre_le": ["u-2*rr-1", "2*rr+1-u", "v-1", "1-v", "r-rr^2+n", "rr^2-n-r"],
+      "loop_le": ["-1"],
+      "branches": [
+        {
+          "when_le": ["-r"],
+          "next": ["rr", "u", "v+2", "r-v", "n"]
+        },
+        {
+          "when_le": ["r"],
+          "next": ["rr", "u+2", "v", "r+u", "n"]
+        }
+      ],
+      "post_le": ["-1"],
+      "file_template": {
+        "y": ["rr", "u", "v", "r"],
+        "z": ["n"],
+        "degree": 2,
+        "coefficient_count": 15,
+        "known_le": []
+      }
+    },
+    {
+      "id": "firefly",
+      "project_id": "firefly",
+      "source": "https://github.com/EcstasyH/invSDP/blob/ae724b11a7d4365b8e7de4831d9da0763fd6985e/benchmarks/masked/ex_firefly.m",
+      "sha256": "87108307ca5bedc676dfd4e115458269ddfe0baf78b343cbae885d22aa49034f",
+      "paper_mask": "listed",
+      "state": ["vd", "vs", "ve", "vi", "vt"],
+      "pre_le": ["vd", "-vd", "vs", "-vs", "ve", "-ve", "vt-vi", "vi-vt", "1-vi"],
+      "loop_le": ["-1"],
+      "branches": [
+        {
+          "when_le": ["vd", "vs", "ve", "1-vi"],
+          "next": ["vd", "vs", "ve+1", "vi-1", "vt"]
+        },
+        {
+          "when_le": ["1-vi", "1-vd", "-1", "-1"],
+          "next": ["vd-1", "vs+2", "ve", "vi-1", "vt"]
+        },
+        {
+          "when_le": ["1-vi", "1-vs", "-1", "-1"],
+          "next": ["vd", "vs+ve+1", "0", "vi-1", "vt"]
+        },
+        {
+          "when_le": ["1-vi", "1-ve", "-1", "-1"],
+          "next": ["vd", "vs+ve+1", "0", "vi-1", "vt"]
+        },
+        {
+          "when_le": ["1-ve", "-1", "-1", "-1"],
+          "next": ["vd+1", "vs", "ve-1", "vi", "vt"]
+        },
+        {
+          "when_le": ["1-vs", "vs-1", "-1", "-1"],
+          "next": ["vd", "vs-1", "ve+1", "vi", "vt"]
+        },
+        {
+          "when_le": ["1-vi", "-1", "-1", "-1"],
+          "next": ["1", "0", "0", "vi+ve+vd+vs-1", "vt"]
+        }
+      ],
+      "post_le": ["-1"],
+      "file_template": {
+        "y": ["vd", "vs", "ve", "vi"],
+        "z": ["vt"],
+        "degree": 1,
+        "coefficient_count": 5,
+        "known_le": ["-vd", "-vs", "-ve", "-vi"]
+      }
+    },
+    {
+      "id": "freire1",
+      "project_id": "freire1",
+      "source": "https://github.com/EcstasyH/invSDP/blob/ae724b11a7d4365b8e7de4831d9da0763fd6985e/benchmarks/masked/ex_freire1.m",
+      "sha256": "e6af4744ae6390bae150d0035a1b8a024a31a4e359b24e914ee1b3beb2283ca6",
+      "paper_mask": "listed",
+      "state": ["x", "r", "a"],
+      "pre_le": ["-a", "x-a/2", "a/2-x", "r", "-r"],
+      "loop_le": ["r-x"],
+      "branches": [
+        {
+          "when_le": ["-1"],
+          "next": ["x-r", "r+1", "a"]
+        }
+      ],
+      "post_le": ["a-r^2-r", "r^2-r-a"],
+      "file_template": {
+        "y": ["x", "r"],
+        "z": ["a"],
+        "degree": 2,
+        "coefficient_count": 6,
+        "known_le": ["-x"]
+      }
+    },
+    {
+      "id": "freire2",
+      "project_id": "freire2",
+      "source": "https://github.com/EcstasyH/invSDP/blob/ae724b11a7d4365b8e7de4831d9da0763fd6985e/benchmarks/masked/ex_freire2.m",
+      "sha256": "04265a879c370fc679d9352654fc801c414d5bd1381ac311669501c04bf995bc",
+      "paper_mask": "NS",
+      "state": ["x", "r", "s", "a"],
+      "pre_le": ["x-a", "a-x", "r-1", "1-r", "s-(13/4)", "(13/4)-s", "-a"],
+      "loop_le": ["s-x"],
+      "branches": [
+        {
+          "when_le": ["-1"],
+          "next": ["x-s", "r+1", "s+6*r+3", "a"]
+        }
+      ],
+      "post_le": ["4*a-4*r^3-6*r^2-3*r", "4*r^3-6*r^2+3*r-1-4*a"],
+      "file_template": {
+        "y": ["x", "r"],
+        "z": ["s", "a"],
+        "degree": 3,
+        "coefficient_count": 20,
+        "known_le": ["-x"]
+      }
+    },
+    {
+      "id": "illinois",
+      "project_id": "illinois",
+      "source": "https://github.com/EcstasyH/invSDP/blob/ae724b11a7d4365b8e7de4831d9da0763fd6985e/benchmarks/masked/ex_illinois.m",
+      "sha256": "ca4019029c19e11d7089734003d5162447ef8df0beffb5da4e72260e81ac2c80",
+      "paper_mask": "listed",
+      "state": ["vd", "vs", "ve", "vi", "vt"],
+      "pre_le": ["vd", "-vd", "vs", "-vs", "ve", "-ve", "vt-vi", "vi-vt", "1-vi"],
+      "loop_le": ["-1"],
+      "branches": [
+        {
+          "when_le": ["1-vi", "vd", "vs", "ve"],
+          "next": ["vd", "vs", "ve+1", "vi-1", "vt"]
+        },
+        {
+          "when_le": ["1-vi", "1-vd", "-1", "-1"],
+          "next": ["vd-1", "vs+2", "ve", "vi-1", "vt"]
+        },
+        {
+          "when_le": ["1-vi", "1-vs", "-1", "-1"],
+          "next": ["vd", "vs+ve+1", "0", "vi-1", "vt"]
+        },
+        {
+          "when_le": ["1-vi", "1-ve", "-1", "-1"],
+          "next": ["vd", "vs+ve+1", "0", "vi-1", "vt"]
+        },
+        {
+          "when_le": ["1-ve", "-1", "-1", "-1"],
+          "next": ["vd+1", "vs", "ve-1", "vi", "vt"]
+        },
+        {
+          "when_le": ["1-vs", "-1", "-1", "-1"],
+          "next": ["vd+1", "0", "ve", "vi+vs-1", "vt"]
+        },
+        {
+          "when_le": ["1-vi", "-1", "-1", "-1"],
+          "next": ["1", "0", "0", "vi+ve+vd+vs-1", "vt"]
+        },
+        {
+          "when_le": ["1-vd", "-1", "-1", "-1"],
+          "next": ["vd-1", "vs", "ve", "vi+1", "vt"]
+        },
+        {
+          "when_le": ["1-vs", "-1", "-1", "-1"],
+          "next": ["vd", "vs-1", "ve", "vi+1", "vt"]
+        },
+        {
+          "when_le": ["1-ve", "-1", "-1", "-1"],
+          "next": ["vd", "vs", "ve-1", "vi+1", "vt"]
+        }
+      ],
+      "post_le": ["-1"],
+      "file_template": {
+        "y": ["vd", "vs", "ve", "vi"],
+        "z": ["vt"],
+        "degree": 1,
+        "coefficient_count": 5,
+        "known_le": ["-vd", "-vs", "-ve", "-vi"]
+      }
+    },
+    {
+      "id": "lcm",
+      "project_id": "lcm",
+      "source": "https://github.com/EcstasyH/invSDP/blob/ae724b11a7d4365b8e7de4831d9da0763fd6985e/benchmarks/masked/ex_lcm.m",
+      "sha256": "1af2d18ace71e3e675df9ac73bf5a7e40770e612e82f672917fc92815658d2a5",
+      "paper_mask": "listed",
+      "state": ["a", "b", "x", "y", "u", "v", "c"],
+      "pre_le": ["x-a", "a-x", "y-b", "b-y", "u-b", "b-u", "v", "-v", "c-a*b", "a*b-c"],
+      "loop_le": ["0"],
+      "branches": [
+        {
+          "when_le": ["y-x"],
+          "next": ["a", "b", "x-y", "y", "u", "v+u", "c"]
+        },
+        {
+          "when_le": ["x-y"],
+          "next": ["a", "b", "x", "y-x", "u+v", "v", "c"]
+        }
+      ],
+      "post_le": ["x*u+y*v-c", "c-x*u-y*v"],
+      "file_template": {
+        "y": ["a", "b", "x", "y", "u", "v"],
+        "z": ["c"],
+        "degree": 2,
+        "coefficient_count": 28,
+        "known_le": []
+      }
+    },
+    {
+      "id": "mannadiv",
+      "project_id": "mannadiv",
+      "source": "https://github.com/EcstasyH/invSDP/blob/ae724b11a7d4365b8e7de4831d9da0763fd6985e/benchmarks/masked/ex_mannadiv.m",
+      "sha256": "3c36079bca8691b0f0653b6ca6cd08f6f2a1e72f3e7d423ea8a7bb508ed286ff",
+      "paper_mask": "listed",
+      "state": ["x2", "y1", "y2", "y3", "x1"],
+      "pre_le": ["-y1", "y1", "-y2", "y2", "y3-x1", "x1-y3", "-x1", "-x2"],
+      "loop_le": ["-y3"],
+      "branches": [
+        {
+          "when_le": ["y2+1-x2", "x2-y2-1"],
+          "next": ["x2", "y1+1", "0", "y3-1", "x1"]
+        },
+        {
+          "when_le": ["y2+2-x2", "-1"],
+          "next": ["x2", "y1", "y2+1", "y3-1", "x1"]
+        },
+        {
+          "when_le": ["x2-y2", "-1"],
+          "next": ["x2", "y1", "y2+1", "y3-1", "x1"]
+        }
+      ],
+      "post_le": ["-1"],
+      "file_template": {
+        "y": ["x2", "y1", "y2", "y3"],
+        "z": ["x1"],
+        "degree": 2,
+        "coefficient_count": 15,
+        "known_le": []
+      }
+    },
+    {
+      "id": "mesi",
+      "project_id": "mesi",
+      "source": "https://github.com/EcstasyH/invSDP/blob/ae724b11a7d4365b8e7de4831d9da0763fd6985e/benchmarks/masked/ex_mesi.m",
+      "sha256": "1456e00d5e34706fc2e20937d8760ee746d1f47df635e65fff8e71a5aeee4aad",
+      "paper_mask": "listed",
+      "state": ["vm", "vs", "ve", "vi", "vt"],
+      "pre_le": ["vm", "-vm", "vs", "-vs", "ve", "-ve", "vt-vi", "vi-vt", "1-vi"],
+      "loop_le": ["-1"],
+      "branches": [
+        {
+          "when_le": ["1-vi"],
+          "next": ["0", "vs+ve+vm+1", "0", "vi-1", "vt"]
+        },
+        {
+          "when_le": ["1-ve"],
+          "next": ["vm+1", "vs", "ve-1", "vi", "vt"]
+        },
+        {
+          "when_le": ["1-vs"],
+          "next": ["0", "0", "1", "vi+vm+ve+vs-1", "vt"]
+        },
+        {
+          "when_le": ["1-vi"],
+          "next": ["0", "0", "1", "vi+vm+ve+vs-1", "vt"]
+        }
+      ],
+      "post_le": ["-1"],
+      "file_template": {
+        "y": ["vm", "vs", "ve", "vi"],
+        "z": ["vt"],
+        "degree": 1,
+        "coefficient_count": 5,
+        "known_le": ["-vm", "-vs", "-ve", "-vi"]
+      }
+    },
+    {
+      "id": "moesi",
+      "project_id": "moesi",
+      "source": "https://github.com/EcstasyH/invSDP/blob/ae724b11a7d4365b8e7de4831d9da0763fd6985e/benchmarks/masked/ex_moesi.m",
+      "sha256": "cfc6df49e41ccd813c213e4bdce22b9d8abe45a69dd6603afbd827984aac6dd5",
+      "paper_mask": "listed",
+      "state": ["vm", "vs", "ve", "vi", "vo", "vt"],
+      "pre_le": ["vm", "-vm", "vs", "-vs", "ve", "-ve", "1-vi", "1-vo", "vt-vi-vo", "vi+vo-vt"],
+      "loop_le": ["-1"],
+      "branches": [
+        {
+          "when_le": ["1-vi"],
+          "next": ["0", "vs+ve+1", "0", "vi-1", "vo+vm", "vt"]
+        },
+        {
+          "when_le": ["1-ve"],
+          "next": ["vm+1", "vs", "ve-1", "vi", "vo", "vt"]
+        },
+        {
+          "when_le": ["1-vs"],
+          "next": ["0", "0", "1", "vi+vm+ve+vs+vo-1", "0", "vt"]
+        },
+        {
+          "when_le": ["1-vo"],
+          "next": ["0", "0", "1", "vi+vm+ve+vs+vo-1", "0", "vt"]
+        },
+        {
+          "when_le": ["1-vi"],
+          "next": ["0", "0", "1", "vi+vm+ve+vs+vo-1", "0", "vt"]
+        }
+      ],
+      "post_le": ["-1"],
+      "file_template": {
+        "y": ["vm", "vs", "ve", "vi", "vo"],
+        "z": ["vt"],
+        "degree": 1,
+        "coefficient_count": 6,
+        "known_le": ["-vm", "-vs", "-ve", "-vi", "-vo"]
+      }
+    },
+    {
+      "id": "petter",
+      "project_id": "petter",
+      "source": "https://github.com/EcstasyH/invSDP/blob/ae724b11a7d4365b8e7de4831d9da0763fd6985e/benchmarks/masked/ex_petter.m",
+      "sha256": "1e0de8080eaba6b55c1756cb92f127218718b2d91f26d5bc645d0de7255acc8c",
+      "paper_mask": "listed",
+      "state": ["n", "s"],
+      "pre_le": ["s", "-s", "n", "-n"],
+      "loop_le": ["-1"],
+      "branches": [
+        {
+          "when_le": ["-1"],
+          "next": ["n+1", "s+n^5"]
+        }
+      ],
+      "post_le": ["-1"],
+      "file_template": {
+        "y": ["n"],
+        "z": ["s"],
+        "degree": 6,
+        "coefficient_count": 7,
+        "known_le": []
+      }
+    },
+    {
+      "id": "readerswriters",
+      "project_id": "readerwriter",
+      "source": "https://github.com/EcstasyH/invSDP/blob/ae724b11a7d4365b8e7de4831d9da0763fd6985e/benchmarks/masked/ex_readerswriters.m",
+      "sha256": "aa30011a092ef943345da2b56363bbef103a80bc8ae68a23115b50a3231973db",
+      "paper_mask": "listed",
+      "state": ["c1", "c2", "r", "w", "k", "k0"],
+      "pre_le": ["r", "-r", "w", "-w", "k-k0", "k0-k", "-c1", "-c2", "-k0"],
+      "loop_le": ["-r*w"],
+      "branches": [
+        {
+          "when_le": ["w", "-w"],
+          "next": ["c1", "c2", "r+1", "w", "k-c1", "k0"]
+        },
+        {
+          "when_le": ["r", "-r"],
+          "next": ["c1", "c2", "r", "w+1", "k-c2", "k0"]
+        },
+        {
+          "when_le": ["w", "-w"],
+          "next": ["c1", "c2", "r-1", "w", "k+c1", "k0"]
+        },
+        {
+          "when_le": ["r", "-r"],
+          "next": ["c1", "c2", "r", "w-1", "k+c2", "k0"]
+        }
+      ],
+      "post_le": ["-1"],
+      "file_template": {
+        "y": ["c1", "c2", "r", "w", "k"],
+        "z": ["k0"],
+        "degree": 2,
+        "coefficient_count": 21,
+        "known_le": ["r*w", "-r*w"]
+      }
+    },
+    {
+      "id": "sqrt",
+      "project_id": "ex_sqrt",
+      "source": "https://github.com/EcstasyH/invSDP/blob/ae724b11a7d4365b8e7de4831d9da0763fd6985e/benchmarks/masked/ex_sqrt.m",
+      "sha256": "de98f7145134e75f2f339067fb74aca02bac969f2a1852e2c610c93daa6c6e41",
+      "paper_mask": "NS",
+      "state": ["su", "t", "n", "a"],
+      "pre_le": ["a", "-a", "su-1", "1-su", "t-1", "1-t", "-n"],
+      "loop_le": ["su-n"],
+      "branches": [
+        {
+          "when_le": ["-1"],
+          "next": ["su+t+2", "t+2", "n", "a+1"]
+        }
+      ],
+      "post_le": ["a^2-n", "n-(a+1)^2"],
+      "file_template": {
+        "y": ["su", "t"],
+        "z": ["n", "a"],
+        "degree": 2,
+        "coefficient_count": 12,
+        "known_le": ["a^2-n"]
+      }
+    },
+    {
+      "id": "wensley",
+      "project_id": "wensely",
+      "source": "https://github.com/EcstasyH/invSDP/blob/ae724b11a7d4365b8e7de4831d9da0763fd6985e/benchmarks/masked/ex_wensley.m",
+      "sha256": "ceee17fa933e0cf4ae60d25ae72696fff1a3eb8c07f174e9b1be837a599dc556",
+      "paper_mask": "NS",
+      "state": ["vp", "vq", "ve", "vd", "vy", "va", "vb"],
+      "pre_le": ["va", "-va", "vb-vq/2", "vq/2-vb", "vd-1", "1-vd", "vy", "-vy", "vp-vq", "-vp", "-ve"],
+      "loop_le": ["ve-vd"],
+      "branches": [
+        {
+          "when_le": ["vp-va-vb"],
+          "next": ["vp", "vq", "ve", "vd/2", "vy", "va", "vb/2"]
+        },
+        {
+          "when_le": ["va+vb-vp"],
+          "next": ["vp", "vq", "ve", "vd/2", "vy+vd/2", "va+vb", "vb/2"]
+        }
+      ],
+      "post_le": ["vy*vq-vp", "vp-(vy+ve)*vq"],
+      "file_template": {
+        "y": ["vp", "vq", "ve", "vd", "vy"],
+        "z": ["va", "vb"],
+        "degree": 2,
+        "coefficient_count": 42,
+        "known_le": []
+      }
+    },
+    {
+      "id": "z3sqrt",
+      "project_id": "z3sqrt",
+      "source": "https://github.com/EcstasyH/invSDP/blob/ae724b11a7d4365b8e7de4831d9da0763fd6985e/benchmarks/masked/ex_z3sqrt.m",
+      "sha256": "bd9619afa04878883a73e8ae6917ca07e3a29999eab5035ccde76c29a211bb22",
+      "paper_mask": "listed",
+      "state": ["ve", "vr", "vq", "vp", "va"],
+      "pre_le": ["vr-va+1", "va-1-vr", "vq-1", "1-vq", "vp-(1/2)", "(1/2)-vp", "1-va", "-ve"],
+      "loop_le": ["ve-2*vp*vr"],
+      "branches": [
+        {
+          "when_le": ["vp+2*vq-2*vr"],
+          "next": ["ve", "2*vr-2*vq-vp", "vq+vp", "vp/2", "va"]
+        },
+        {
+          "when_le": ["2*vr-2*vp-vq"],
+          "next": ["ve", "2*vr", "vq", "vp/2", "va"]
+        }
+      ],
+      "post_le": ["va-ve-vq^2"],
+      "file_template": {
+        "y": ["ve", "vr", "vq", "vp"],
+        "z": ["va"],
+        "degree": 2,
+        "coefficient_count": 15,
+        "known_le": ["-ve"]
+      }
+    }
+  ]
+}

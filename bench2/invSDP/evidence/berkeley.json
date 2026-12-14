@@ -1,0 +1,19 @@
+{
+  "id": "berkeley",
+  "synthesisSeconds": 9.7443433,
+  "solverSeconds": 0.1749434,
+  "modelSeconds": 5.2700566,
+  "problem": 0,
+  "solverInfo": "Successfully solved (MOSEK-SDP)",
+  "degree": 1,
+  "sosDegree": 2,
+  "coefficientCount": 5,
+  "status": "candidate",
+  "rawCoefficients": [
+    -1.1846907628296695E-10,
+    0.99999999589682487,
+    0.99999999605919754,
+    0.99999999602355838,
+    0.99999999554439056
+  ]
+}

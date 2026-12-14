@@ -1,0 +1,20 @@
+{
+  "id": "freire1",
+  "synthesisSeconds": 0.4103014,
+  "solverSeconds": 0.0128299,
+  "modelSeconds": 0.18917009999999818,
+  "problem": 0,
+  "solverInfo": "Successfully solved (MOSEK-SDP)",
+  "degree": 2,
+  "sosDegree": 2,
+  "coefficientCount": 6,
+  "status": "candidate",
+  "rawCoefficients": [
+    2.1014206592855025E-9,
+    1.9999999295658606,
+    -0.9999999614059184,
+    -4.2660376199025722E-9,
+    -1.020297687574645E-8,
+    0.9999999657107087
+  ]
+}

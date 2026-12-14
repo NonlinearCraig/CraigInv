@@ -1,5 +1,5 @@
 {
-  "startedLocal": "2026-12-14 18:29:42.525",
+  "startedLocal": "2026-12-14 20:55:55.424",
   "matlab": "9.14.0.2674353 (R2023a) Update 7",
   "yalmip": "20250626",
   "mosek": {
@@ -8,12 +8,12 @@
     "revision": 10
   },
   "inputSHA256": "2d6268570b5dfbec66fb39706b5269e5a5a5a4ac968de77696492a7da29fb4fb",
-  "driverSHA256": "525e4a219e1f17409ae6dc39e5ee5a69a7c08433967bb37a4960bf4a3d599d7a",
-  "solverSHA256": "598b5148830262b2a4841d2fcf2bd30b0e7619de5e990d00cd7756d3182c5aca",
+  "driverSHA256": "e2be604c1da2b7bf9d1fc8370f20630171bc5f3a50eb5e13d51615606823dcbf",
+  "solverSHA256": "da01e08ed1d2070795d8f12796f50a663942a4e1bad1a059c90b186374a5076a",
   "method": "CraigInv / masked / GramSOS",
-  "depth": 1,
+  "depth": 0,
   "iterationCap": 8,
-  "synthesisBudget": 90,
+  "synthesisBudget": 600,
   "results": [
     {
       "y": [
@@ -37,12 +37,12 @@
         {
           "iteration": 1,
           "A": {
-            "lambda": 0.500000000016848,
-            "solverSeconds": 0.0063333,
+            "lambda": 1.4999999998776417,
+            "solverSeconds": 0.0072367,
             "gramOrder": 6,
             "gramCount": 8,
             "recovery": "rationalize",
-            "seconds": 1.2160911,
+            "seconds": 1.1713664,
             "multipliers": [
               1,
               1,
@@ -51,12 +51,12 @@
             ]
           },
           "B": {
-            "lambda": -9.4120313857790963E-9,
-            "solverSeconds": 0.0051874,
+            "lambda": -9.4120313864802063E-9,
+            "solverSeconds": 0.0047226,
             "gramOrder": 6,
             "gramCount": 8,
             "recovery": "rationalize",
-            "seconds": 0.224789
+            "seconds": 0.2217757
           },
           "polynomials": [
             [
@@ -119,7 +119,7 @@
           0,
           0,
           0,
-          1,
+          0,
           1
         ],
         [
@@ -127,7 +127,7 @@
           1,
           0,
           0,
-          1,
+          0,
           1
         ],
         [
@@ -147,7 +147,7 @@
           1
         ]
       ],
-      "initialSeconds": 0.3123303,
+      "initialSeconds": 0.3060632,
       "initialDefect": 1,
       "defect": 0,
       "candidate": [
@@ -195,7 +195,7 @@
       "status": "candidate",
       "id": "berkeley",
       "sourceSHA256": "d7fe901446d8397ea5fd383cf6609173977b40e43c7e8e517a4f71e7f06e68c3",
-      "synthesisSeconds": 1.8126936
+      "synthesisSeconds": 1.758311
     },
     {
       "y": [
@@ -213,12 +213,12 @@
         {
           "iteration": 1,
           "A": {
-            "lambda": 6.5862788141663549,
-            "solverSeconds": 0.0169885,
+            "lambda": 6.0000000006522765,
+            "solverSeconds": 0.0170496,
             "gramOrder": 15,
             "gramCount": 6,
             "recovery": "rationalize",
-            "seconds": 0.1658476,
+            "seconds": 0.1658104,
             "multipliers": [
               [
                 [
@@ -240,12 +240,12 @@
             ]
           },
           "B": {
-            "lambda": 2.4363789506306872E-12,
-            "solverSeconds": 0.0147208,
+            "lambda": 2.3750758915438611E-12,
+            "solverSeconds": 0.0160024,
             "gramOrder": 15,
             "gramCount": 6,
             "recovery": "rationalize",
-            "seconds": 0.3676292
+            "seconds": 0.3643206
           },
           "polynomials": [
             [
@@ -311,9 +311,9 @@
         ],
         [
           2,
-          1,
-          6,
-          6,
+          0,
+          0,
+          0,
           1,
           1,
           1
@@ -328,8 +328,8 @@
           1
         ]
       ],
-      "initialSeconds": 0.0510898,
-      "initialDefect": 26,
+      "initialSeconds": 0.0482088,
+      "initialDefect": 2.0526315789473686,
       "defect": 6.2172489379008766E-15,
       "candidate": [
         [
@@ -372,7 +372,7 @@
       "status": "candidate",
       "id": "cohencu",
       "sourceSHA256": "43baffe8f053171d81ea24e08764f4fcc6b0b110be45c07a6660fa2ea3c35e11",
-      "synthesisSeconds": 0.6142378
+      "synthesisSeconds": 0.6081542
     },
     {
       "y": [
@@ -387,8 +387,154 @@
       "degree": 2,
       "branches": 1,
       "sideConditions": [],
-      "trace": [],
-      "iterations": 0,
+      "trace": [
+        {
+          "iteration": 1,
+          "A": {
+            "lambda": 0.18301270172850898,
+            "solverSeconds": 0.0163461,
+            "gramOrder": 21,
+            "gramCount": 2,
+            "recovery": "rationalize",
+            "seconds": 0.2656193,
+            "multipliers": [
+              1
+            ]
+          },
+          "B": {
+            "lambda": 1.8551498348756635E-9,
+            "solverSeconds": 0.0178053,
+            "gramOrder": 21,
+            "gramCount": 2,
+            "recovery": "rationalize",
+            "seconds": 0.0727868
+          },
+          "polynomials": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              1
+            ],
+            [
+              2,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              1,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              1,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              1,
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              0,
+              1
+            ]
+          ],
+          "defect": 2.2204460492503131E-16
+        }
+      ],
+      "iterations": 1,
       "guardWeights": [],
       "initial": [
         [
@@ -460,7 +606,7 @@
           0,
           0,
           1,
-          1,
+          0,
           1
         ],
         [
@@ -512,8 +658,8 @@
           1
         ]
       ],
-      "initialSeconds": 0.0220567,
-      "initialDefect": 2.2204460492503131E-16,
+      "initialSeconds": 0.0189579,
+      "initialDefect": 1,
       "defect": 2.2204460492503131E-16,
       "candidate": [
         [
@@ -640,7 +786,7 @@
       "status": "candidate",
       "id": "cohendiv",
       "sourceSHA256": "1d73d3f8ca293a249f0ffc5c6fbcb22a3402c30969767577667502a56c01437d",
-      "synthesisSeconds": 0.0238389
+      "synthesisSeconds": 0.3620663
     },
     {
       "y": [
@@ -662,12 +808,12 @@
         {
           "iteration": 1,
           "A": {
-            "lambda": 0.70710678021693052,
-            "solverSeconds": 0.0066089,
+            "lambda": 0.50000000003746847,
+            "solverSeconds": 0.0071123,
             "gramOrder": 9,
             "gramCount": 8,
             "recovery": "rationalize",
-            "seconds": 0.2922899,
+            "seconds": 0.0623486,
             "multipliers": [
               [
                 [
@@ -692,12 +838,12 @@
             ]
           },
           "B": {
-            "lambda": 5.9211428322029113E-10,
-            "solverSeconds": 0.010061,
+            "lambda": 2.434473678593201E-10,
+            "solverSeconds": 0.0098,
             "gramOrder": 9,
             "gramCount": 8,
             "recovery": "rationalize",
-            "seconds": 0.0841508
+            "seconds": 0.063321
           },
           "polynomials": [
             [
@@ -1171,7 +1317,7 @@
           0,
           0,
           0,
-          1,
+          0,
           1,
           1
         ],
@@ -1242,7 +1388,7 @@
           0,
           1,
           0,
-          1,
+          0,
           0,
           1,
           1
@@ -1380,7 +1526,7 @@
           1
         ]
       ],
-      "initialSeconds": 0.0316544,
+      "initialSeconds": 0.0193224,
       "initialDefect": 1,
       "defect": 4.4408920985006262E-16,
       "candidate": [
@@ -1724,7 +1870,7 @@
       "status": "candidate",
       "id": "euclidex2",
       "sourceSHA256": "e8d6fa81562a5467207fc07c2ecb9ecdd16265bdc2036785aec1e5a2fcbb56d4",
-      "synthesisSeconds": 0.4141287
+      "synthesisSeconds": 0.1568986
     },
     {
       "y": [
@@ -1743,24 +1889,24 @@
         {
           "iteration": 1,
           "A": {
-            "lambda": 0.60355338133903225,
-            "solverSeconds": 0.0033786,
+            "lambda": 0.49999999999331424,
+            "solverSeconds": 0.0035139,
             "gramOrder": 6,
             "gramCount": 4,
             "recovery": "rationalize",
-            "seconds": 0.0515808,
+            "seconds": 0.0401913,
             "multipliers": [
               1,
               1
             ]
           },
           "B": {
-            "lambda": 6.4391204783114E-9,
-            "solverSeconds": 0.0033358,
+            "lambda": 6.3947293161043157E-9,
+            "solverSeconds": 0.0038214,
             "gramOrder": 6,
             "gramCount": 4,
             "recovery": "rationalize",
-            "seconds": 0.0430126
+            "seconds": 0.0538223
           },
           "polynomials": [
             [
@@ -1895,8 +2041,8 @@
           0,
           0,
           0,
-          3,
-          8
+          0,
+          1
         ],
         [
           1,
@@ -1911,8 +2057,8 @@
           1,
           0,
           0,
-          -1,
-          2
+          0,
+          1
         ],
         [
           0,
@@ -1935,7 +2081,7 @@
           0,
           0,
           0,
-          0,
+          1,
           1
         ],
         [
@@ -1967,8 +2113,8 @@
           2,
           0,
           0,
-          1,
-          4
+          0,
+          1
         ],
         [
           0,
@@ -1991,8 +2137,8 @@
           0,
           2,
           0,
-          -1,
-          8
+          0,
+          1
         ],
         [
           0,
@@ -2011,8 +2157,8 @@
           1
         ]
       ],
-      "initialSeconds": 0.0613341,
-      "initialDefect": 0.5,
+      "initialSeconds": 0.0624678,
+      "initialDefect": 1,
       "defect": 0,
       "candidate": [
         [
@@ -2139,7 +2285,7 @@
       "status": "candidate",
       "id": "fermat2",
       "sourceSHA256": "e44f6d4f89bb92757ba0e48f45eb2f8af555b2d45087d90a416b5f2445e7b49d",
-      "synthesisSeconds": 0.1601604
+      "synthesisSeconds": 0.1678426
     },
     {
       "y": [
@@ -2159,8 +2305,80 @@
         "-ve",
         "-vi"
       ],
-      "trace": [],
-      "iterations": 0,
+      "trace": [
+        {
+          "iteration": 1,
+          "A": {
+            "lambda": 1.4999999945780209,
+            "solverSeconds": 0.007577,
+            "gramOrder": 6,
+            "gramCount": 14,
+            "recovery": "rationalize",
+            "seconds": 0.0855694,
+            "multipliers": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          "B": {
+            "lambda": -7.7526693805905657E-15,
+            "solverSeconds": 0.0066961,
+            "gramOrder": 6,
+            "gramCount": 14,
+            "recovery": "rationalize",
+            "seconds": 0.0812148
+          },
+          "polynomials": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ]
+          ],
+          "defect": 2.2204460492503131E-16
+        }
+      ],
+      "iterations": 1,
       "guardWeights": [],
       "initial": [
         [
@@ -2176,7 +2394,7 @@
           0,
           0,
           0,
-          1,
+          0,
           1
         ],
         [
@@ -2184,7 +2402,7 @@
           1,
           0,
           0,
-          1,
+          0,
           1
         ],
         [
@@ -2192,7 +2410,7 @@
           0,
           1,
           0,
-          1,
+          0,
           1
         ],
         [
@@ -2204,8 +2422,8 @@
           1
         ]
       ],
-      "initialSeconds": 0.0289186,
-      "initialDefect": 2.2204460492503131E-16,
+      "initialSeconds": 0.0147874,
+      "initialDefect": 1,
       "defect": 2.2204460492503131E-16,
       "candidate": [
         [
@@ -2252,7 +2470,7 @@
       "status": "candidate",
       "id": "firefly",
       "sourceSHA256": "87108307ca5bedc676dfd4e115458269ddfe0baf78b343cbae885d22aa49034f",
-      "synthesisSeconds": 0.0389158
+      "synthesisSeconds": 0.1962066
     },
     {
       "y": [
@@ -2308,7 +2526,7 @@
           1
         ]
       ],
-      "initialSeconds": 0.021122,
+      "initialSeconds": 0.021727,
       "initialDefect": 4.4408920985006262E-16,
       "defect": 4.4408920985006262E-16,
       "candidate": [
@@ -2352,7 +2570,7 @@
       "status": "candidate",
       "id": "freire1",
       "sourceSHA256": "e6af4744ae6390bae150d0035a1b8a024a31a4e359b24e914ee1b3beb2283ca6",
-      "synthesisSeconds": 0.0228842
+      "synthesisSeconds": 0.0240602
     },
     {
       "y": [
@@ -2456,7 +2674,7 @@
           1
         ]
       ],
-      "initialSeconds": 0.0482317,
+      "initialSeconds": 0.0430538,
       "initialDefect": 1.1102230246251565E-15,
       "defect": 1.1102230246251565E-15,
       "candidate": [
@@ -2544,7 +2762,7 @@
       "status": "candidate",
       "id": "freire2",
       "sourceSHA256": "04265a879c370fc679d9352654fc801c414d5bd1381ac311669501c04bf995bc",
-      "synthesisSeconds": 0.0499959
+      "synthesisSeconds": 0.045471
     },
     {
       "y": [
@@ -2564,8 +2782,83 @@
         "-ve",
         "-vi"
       ],
-      "trace": [],
-      "iterations": 0,
+      "trace": [
+        {
+          "iteration": 1,
+          "A": {
+            "lambda": 1.4999999761874145,
+            "solverSeconds": 0.0081929,
+            "gramOrder": 6,
+            "gramCount": 20,
+            "recovery": "rationalize",
+            "seconds": 0.1113087,
+            "multipliers": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          "B": {
+            "lambda": -4.3784236468700188E-12,
+            "solverSeconds": 0.0076971,
+            "gramOrder": 6,
+            "gramCount": 20,
+            "recovery": "rationalize",
+            "seconds": 0.0984633
+          },
+          "polynomials": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ]
+          ],
+          "defect": 2.2204460492503131E-16
+        }
+      ],
+      "iterations": 1,
       "guardWeights": [],
       "initial": [
         [
@@ -2581,7 +2874,7 @@
           0,
           0,
           0,
-          1,
+          0,
           1
         ],
         [
@@ -2589,7 +2882,7 @@
           1,
           0,
           0,
-          1,
+          0,
           1
         ],
         [
@@ -2597,7 +2890,7 @@
           0,
           1,
           0,
-          1,
+          0,
           1
         ],
         [
@@ -2609,8 +2902,8 @@
           1
         ]
       ],
-      "initialSeconds": 0.0254509,
-      "initialDefect": 2.2204460492503131E-16,
+      "initialSeconds": 0.0120226,
+      "initialDefect": 1,
       "defect": 2.2204460492503131E-16,
       "candidate": [
         [
@@ -2657,7 +2950,7 @@
       "status": "candidate",
       "id": "illinois",
       "sourceSHA256": "ca4019029c19e11d7089734003d5162447ef8df0beffb5da4e72260e81ac2c80",
-      "synthesisSeconds": 0.0315303
+      "synthesisSeconds": 0.2312772
     },
     {
       "y": [
@@ -2959,7 +3252,7 @@
           1
         ]
       ],
-      "initialSeconds": 0.033292,
+      "initialSeconds": 0.0183684,
       "initialDefect": 2.2204460492503131E-16,
       "defect": 2.2204460492503131E-16,
       "candidate": [
@@ -3247,7 +3540,7 @@
       "status": "candidate",
       "id": "lcm",
       "sourceSHA256": "1af2d18ace71e3e675df9ac73bf5a7e40770e612e82f672917fc92815658d2a5",
-      "synthesisSeconds": 0.0345564
+      "synthesisSeconds": 0.0235972
     },
     {
       "y": [
@@ -3262,8 +3555,156 @@
       "degree": 2,
       "branches": 3,
       "sideConditions": [],
-      "trace": [],
-      "iterations": 0,
+      "trace": [
+        {
+          "iteration": 1,
+          "A": {
+            "lambda": 0.99999999999448785,
+            "solverSeconds": 0.0044295,
+            "gramOrder": 6,
+            "gramCount": 6,
+            "recovery": "rationalize",
+            "seconds": 0.0419105,
+            "multipliers": [
+              1,
+              1,
+              1
+            ]
+          },
+          "B": {
+            "lambda": 8.8982983427348394E-13,
+            "solverSeconds": 0.0047353,
+            "gramOrder": 6,
+            "gramCount": 6,
+            "recovery": "rationalize",
+            "seconds": 0.041915
+          },
+          "polynomials": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              2,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0,
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              1,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              1,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              1,
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              0,
+              1
+            ]
+          ],
+          "defect": 1.1102230246251565E-16
+        }
+      ],
+      "iterations": 1,
       "guardWeights": [],
       "initial": [
         [
@@ -3295,7 +3736,7 @@
           0,
           1,
           0,
-          1,
+          0,
           1
         ],
         [
@@ -3319,7 +3760,7 @@
           1,
           0,
           0,
-          1,
+          0,
           1
         ],
         [
@@ -3387,8 +3828,8 @@
           1
         ]
       ],
-      "initialSeconds": 0.0186475,
-      "initialDefect": 1.1102230246251565E-16,
+      "initialSeconds": 0.0062897,
+      "initialDefect": 1,
       "defect": 1.1102230246251565E-16,
       "candidate": [
         [
@@ -3515,7 +3956,7 @@
       "status": "candidate",
       "id": "mannadiv",
       "sourceSHA256": "3c36079bca8691b0f0653b6ca6cd08f6f2a1e72f3e7d423ea8a7bb508ed286ff",
-      "synthesisSeconds": 0.0237182
+      "synthesisSeconds": 0.1009263
     },
     {
       "y": [
@@ -3535,8 +3976,77 @@
         "-ve",
         "-vi"
       ],
-      "trace": [],
-      "iterations": 0,
+      "trace": [
+        {
+          "iteration": 1,
+          "A": {
+            "lambda": 1.4999999783812723,
+            "solverSeconds": 0.0043956,
+            "gramOrder": 6,
+            "gramCount": 8,
+            "recovery": "rationalize",
+            "seconds": 0.0530933,
+            "multipliers": [
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          "B": {
+            "lambda": -9.4120313861158365E-9,
+            "solverSeconds": 0.0041657,
+            "gramOrder": 6,
+            "gramCount": 8,
+            "recovery": "rationalize",
+            "seconds": 0.0452083
+          },
+          "polynomials": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ]
+          ],
+          "defect": 0
+        }
+      ],
+      "iterations": 1,
       "guardWeights": [],
       "initial": [
         [
@@ -3552,7 +4062,7 @@
           0,
           0,
           0,
-          1,
+          0,
           1
         ],
         [
@@ -3560,7 +4070,7 @@
           1,
           0,
           0,
-          1,
+          0,
           1
         ],
         [
@@ -3568,7 +4078,7 @@
           0,
           1,
           0,
-          1,
+          0,
           1
         ],
         [
@@ -3580,8 +4090,8 @@
           1
         ]
       ],
-      "initialSeconds": 0.0097599,
-      "initialDefect": 0,
+      "initialSeconds": 0.0060029,
+      "initialDefect": 1,
       "defect": 0,
       "candidate": [
         [
@@ -3628,7 +4138,7 @@
       "status": "candidate",
       "id": "mesi",
       "sourceSHA256": "1456e00d5e34706fc2e20937d8760ee746d1f47df635e65fff8e71a5aeee4aad",
-      "synthesisSeconds": 0.0114165
+      "synthesisSeconds": 0.1075608
     },
     {
       "y": [
@@ -3650,8 +4160,92 @@
         "-vi",
         "-vo"
       ],
-      "trace": [],
-      "iterations": 0,
+      "trace": [
+        {
+          "iteration": 1,
+          "A": {
+            "lambda": 1.4999999836317659,
+            "solverSeconds": 0.0061894,
+            "gramOrder": 7,
+            "gramCount": 10,
+            "recovery": "rationalize",
+            "seconds": 0.0620069,
+            "multipliers": [
+              1,
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          "B": {
+            "lambda": 2.9407436584994189E-12,
+            "solverSeconds": 0.0059501,
+            "gramOrder": 7,
+            "gramCount": 10,
+            "recovery": "rationalize",
+            "seconds": 0.0559204
+          },
+          "polynomials": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ]
+          ],
+          "defect": 2.2204460492503131E-16
+        }
+      ],
+      "iterations": 1,
       "guardWeights": [],
       "initial": [
         [
@@ -3669,7 +4263,7 @@
           0,
           0,
           0,
-          1,
+          0,
           1
         ],
         [
@@ -3678,7 +4272,7 @@
           0,
           0,
           0,
-          1,
+          0,
           1
         ],
         [
@@ -3687,7 +4281,7 @@
           1,
           0,
           0,
-          1,
+          0,
           1
         ],
         [
@@ -3709,8 +4303,8 @@
           1
         ]
       ],
-      "initialSeconds": 0.0144038,
-      "initialDefect": 2.2204460492503131E-16,
+      "initialSeconds": 0.0076864,
+      "initialDefect": 1,
       "defect": 2.2204460492503131E-16,
       "candidate": [
         [
@@ -3771,7 +4365,7 @@
       "status": "candidate",
       "id": "moesi",
       "sourceSHA256": "cfc6df49e41ccd813c213e4bdce22b9d8abe45a69dd6603afbd827984aac6dd5",
-      "synthesisSeconds": 0.0167737
+      "synthesisSeconds": 0.1299161
     },
     {
       "y": [
@@ -3788,22 +4382,22 @@
           "iteration": 1,
           "A": {
             "lambda": 0.39057092113994252,
-            "solverSeconds": 0.0055675,
+            "solverSeconds": 0.0042614,
             "gramOrder": 10,
             "gramCount": 2,
             "recovery": "rationalize",
-            "seconds": 0.0373932,
+            "seconds": 0.0267117,
             "multipliers": [
               1
             ]
           },
           "B": {
-            "lambda": 2.4444582932173097E-13,
-            "solverSeconds": 0.0045462,
+            "lambda": 8.6761297400299127E-13,
+            "solverSeconds": 0.0040179,
             "gramOrder": 10,
             "gramCount": 2,
             "recovery": "rationalize",
-            "seconds": 0.0446294
+            "seconds": 0.0447006
           },
           "polynomials": [
             [
@@ -3884,7 +4478,7 @@
           1
         ]
       ],
-      "initialSeconds": 0.018065,
+      "initialSeconds": 0.0198094,
       "initialDefect": 1,
       "defect": 2.2204460492503131E-16,
       "candidate": [
@@ -3927,7 +4521,7 @@
       "status": "candidate",
       "id": "petter",
       "sourceSHA256": "1e0de8080eaba6b55c1756cb92f127218718b2d91f26d5bc645d0de7255acc8c",
-      "synthesisSeconds": 0.1072039
+      "synthesisSeconds": 0.0962364
     },
     {
       "y": [
@@ -3946,8 +4540,227 @@
         "r*w",
         "-r*w"
       ],
-      "trace": [],
-      "iterations": 0,
+      "trace": [
+        {
+          "iteration": 1,
+          "A": {
+            "lambda": 0.50000000002046674,
+            "solverSeconds": 0.0045762,
+            "gramOrder": 7,
+            "gramCount": 8,
+            "recovery": "rationalize",
+            "seconds": 0.0505451,
+            "multipliers": [
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          "B": {
+            "lambda": 1.3866860353498643E-10,
+            "solverSeconds": 0.0096447,
+            "gramOrder": 7,
+            "gramCount": 8,
+            "recovery": "rationalize",
+            "unusedCoefficientsSetToZero": 17,
+            "seconds": 0.0661473
+          },
+          "polynomials": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              1,
+              0,
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              1,
+              1,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              1
+            ]
+          ],
+          "defect": 2.2204460492503131E-16
+        }
+      ],
+      "iterations": 1,
       "guardWeights": [],
       "initial": [
         [
@@ -4028,7 +4841,7 @@
           1,
           0,
           0,
-          1,
+          0,
           1
         ],
         [
@@ -4073,7 +4886,7 @@
           0,
           1,
           0,
-          1,
+          0,
           1
         ],
         [
@@ -4140,8 +4953,8 @@
           1
         ]
       ],
-      "initialSeconds": 0.0199508,
-      "initialDefect": 2.2204460492503131E-16,
+      "initialSeconds": 0.0067826,
+      "initialDefect": 1,
       "defect": 2.2204460492503131E-16,
       "candidate": [
         [
@@ -4337,7 +5150,7 @@
       "status": "candidate",
       "id": "readerswriters",
       "sourceSHA256": "aa30011a092ef943345da2b56363bbef103a80bc8ae68a23115b50a3231973db",
-      "synthesisSeconds": 0.0294169
+      "synthesisSeconds": 0.1383041
     },
     {
       "y": [
@@ -4357,12 +5170,12 @@
         {
           "iteration": 1,
           "A": {
-            "lambda": 2.4142135697884561,
-            "solverSeconds": 0.0032682,
+            "lambda": 2.0000000006743952,
+            "solverSeconds": 0.0034531,
             "gramOrder": 5,
             "gramCount": 4,
             "recovery": "rationalize",
-            "seconds": 0.0341433,
+            "seconds": 0.0358994,
             "multipliers": [
               [
                 [
@@ -4377,12 +5190,12 @@
             ]
           },
           "B": {
-            "lambda": 9.4793858940433221E-10,
-            "solverSeconds": 0.0034371,
+            "lambda": 3.8292823441208839E-9,
+            "solverSeconds": 0.0033341,
             "gramOrder": 5,
             "gramCount": 4,
             "recovery": "rationalize",
-            "seconds": 0.0523592
+            "seconds": 0.0551429
           },
           "polynomials": [
             [
@@ -4486,14 +5299,14 @@
         [
           0,
           2,
-          1,
-          2,
+          0,
+          0,
           1,
           1
         ]
       ],
-      "initialSeconds": 0.016979,
-      "initialDefect": 2.1818181818181808,
+      "initialSeconds": 0.0167709,
+      "initialDefect": 1.3636363636363638,
       "defect": 6.6613381477509392E-16,
       "candidate": [
         [
@@ -4548,7 +5361,7 @@
       "status": "candidate",
       "id": "sqrt",
       "sourceSHA256": "de98f7145134e75f2f339067fb74aca02bac969f2a1852e2c610c93daa6c6e41",
-      "synthesisSeconds": 0.1061423
+      "synthesisSeconds": 0.1118079
     },
     {
       "y": [
@@ -4572,8 +5385,284 @@
         "vy*vq-vp",
         "vp-(vy+vd)*vq"
       ],
-      "trace": [],
-      "iterations": 0,
+      "trace": [
+        {
+          "iteration": 1,
+          "A": {
+            "lambda": 0.249999997714927,
+            "solverSeconds": 0.0053317,
+            "gramOrder": 8,
+            "gramCount": 8,
+            "recovery": "rationalize",
+            "seconds": 0.048525,
+            "multipliers": [
+              [
+                [
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0.5
+                ]
+              ],
+              [
+                [
+                  1,
+                  1
+                ],
+                [
+                  0,
+                  0.5
+                ]
+              ]
+            ]
+          },
+          "B": {
+            "lambda": 6.9929540268672858E-12,
+            "solverSeconds": 0.0074466,
+            "gramOrder": 8,
+            "gramCount": 8,
+            "recovery": "rationalize",
+            "seconds": 0.0549774
+          },
+          "polynomials": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              1
+            ],
+            [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              1,
+              0,
+              1,
+              0,
+              0,
+              1,
+              1,
+              2
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              1,
+              1,
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              1,
+              0,
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0,
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              1,
+              1
+            ]
+          ],
+          "defect": 3.3306690738754696E-16
+        }
+      ],
+      "iterations": 1,
       "guardWeights": [],
       "initial": [
         [
@@ -4605,138 +5694,138 @@
           0,
           0,
           0,
-          0,
-          1,
-          1
-        ],
-        [
-          0,
-          0,
-          1,
-          0,
-          0,
-          0,
-          0,
-          1,
-          1
-        ],
-        [
-          0,
-          0,
-          0,
-          1,
-          0,
-          0,
-          0,
-          1,
-          1
-        ],
-        [
-          0,
-          0,
-          0,
-          0,
-          1,
-          0,
-          0,
-          1,
-          1
-        ],
-        [
-          2,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          1,
-          1
-        ],
-        [
-          1,
-          1,
-          0,
-          0,
-          0,
-          0,
-          0,
-          1,
-          1
-        ],
-        [
-          1,
-          0,
-          1,
-          0,
-          0,
-          0,
-          0,
-          1,
-          1
-        ],
-        [
-          1,
-          0,
-          0,
-          1,
-          0,
-          0,
-          0,
-          1,
-          1
-        ],
-        [
-          1,
-          0,
-          0,
-          0,
-          1,
-          0,
-          0,
-          1,
-          1
-        ],
-        [
-          0,
-          2,
-          0,
-          0,
-          0,
-          0,
-          0,
-          1,
-          1
-        ],
-        [
-          0,
-          1,
-          1,
-          0,
-          0,
-          0,
-          0,
-          1,
-          1
-        ],
-        [
-          0,
-          1,
-          0,
-          1,
-          0,
-          0,
           1,
           1,
           2
         ],
         [
           0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
           1,
           0,
           0,
           1,
+          1
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
           1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
           0,
           1,
           1
@@ -4808,8 +5897,8 @@
           1
         ]
       ],
-      "initialSeconds": 0.0243384,
-      "initialDefect": 3.3306690738754696E-16,
+      "initialSeconds": 0.0187931,
+      "initialDefect": 0.6,
       "defect": 3.3306690738754696E-16,
       "candidate": [
         [
@@ -5047,7 +6136,7 @@
       "status": "candidate",
       "id": "wensley",
       "sourceSHA256": "ceee17fa933e0cf4ae60d25ae72696fff1a3eb8c07f174e9b1be837a599dc556",
-      "synthesisSeconds": 0.027372
+      "synthesisSeconds": 0.1288153
     },
     {
       "y": [
@@ -5189,7 +6278,7 @@
           1
         ]
       ],
-      "initialSeconds": 0.020036,
+      "initialSeconds": 0.01424,
       "initialDefect": 4.4408920985006262E-16,
       "defect": 4.4408920985006262E-16,
       "candidate": [
@@ -5317,7 +6406,7 @@
       "status": "candidate",
       "id": "z3sqrt",
       "sourceSHA256": "bd9619afa04878883a73e8ae6917ca07e3a29999eab5035ccde76c29a211bb22",
-      "synthesisSeconds": 0.0211384
+      "synthesisSeconds": 0.0165206
     }
   ]
 }

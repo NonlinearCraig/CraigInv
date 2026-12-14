@@ -1,3 +1,0 @@
-Benchmark: fermat2
-----------------------------
-No solution is found

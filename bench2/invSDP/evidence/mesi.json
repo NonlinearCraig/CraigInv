@@ -1,0 +1,19 @@
+{
+  "id": "mesi",
+  "synthesisSeconds": 2.5748046,
+  "solverSeconds": 0.1514646,
+  "modelSeconds": 1.3085354000000009,
+  "problem": 0,
+  "solverInfo": "Successfully solved (MOSEK-SDP)",
+  "degree": 1,
+  "sosDegree": 2,
+  "coefficientCount": 5,
+  "status": "candidate",
+  "rawCoefficients": [
+    -3.4389851837733328E-10,
+    0.99999999581366927,
+    0.999999995827022,
+    0.99999999584304888,
+    0.99999999584936461
+  ]
+}

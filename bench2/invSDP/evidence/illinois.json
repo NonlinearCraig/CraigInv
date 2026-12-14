@@ -1,0 +1,19 @@
+{
+  "id": "illinois",
+  "synthesisSeconds": 10.2180746,
+  "solverSeconds": 0.4007857,
+  "modelSeconds": 5.3652142999999981,
+  "problem": 0,
+  "solverInfo": "Successfully solved (MOSEK-SDP)",
+  "degree": 1,
+  "sosDegree": 2,
+  "coefficientCount": 5,
+  "status": "candidate",
+  "rawCoefficients": [
+    1.0161285096029821E-9,
+    0.99999999482764312,
+    0.99999999495856051,
+    0.99999999493520275,
+    0.99999999506270476
+  ]
+}

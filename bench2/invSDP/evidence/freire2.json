@@ -1,0 +1,12 @@
+{
+  "id": "freire2",
+  "synthesisSeconds": 1.7402576,
+  "solverSeconds": 0.3106252,
+  "modelSeconds": 0.60837479999999688,
+  "problem": 2,
+  "solverInfo": "Unbounded objective function (<a href=\"yalmip.github.io/debuggingunbounded\">learn to debug</a>) (MOSEK-SDP)",
+  "degree": 3,
+  "sosDegree": 4,
+  "coefficientCount": 20,
+  "status": "no_candidate"
+}

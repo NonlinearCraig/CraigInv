@@ -1,0 +1,12 @@
+{
+  "id": "sqrt",
+  "synthesisSeconds": 0.8833101,
+  "solverSeconds": 0,
+  "modelSeconds": 0.44399999999999551,
+  "problem": -4,
+  "solverInfo": "Solver not applicable (mosek does not support quadratic semidefinite constraints)",
+  "degree": 2,
+  "sosDegree": 2,
+  "coefficientCount": 12,
+  "status": "no_candidate"
+}

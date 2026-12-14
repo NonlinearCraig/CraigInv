@@ -1,0 +1,4 @@
+success
+2.46
+k0
+-0	1	-0	c1	-0	c2	0	r	0	w	1	k	0	c1^2	0	c1*c2	0	c2^2	1	c1*r	0	c2*r	0	r^2	0	c1*w	1	c2*w	0 + 1/(235)	r*w	0	w^2	0	c1*k	0	c2*k	0	r*k	0	w*k	0	k^2	

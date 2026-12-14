@@ -1,0 +1,37 @@
+{
+  "matlab": "9.14.0.2674353 (R2023a) Update 7",
+  "yalmip": "20250626",
+  "mosek": {
+    "major": 11,
+    "minor": 1,
+    "revision": 10
+  },
+  "startedLocal": "2026-12-14 21:24:05.340",
+  "budget": 600,
+  "algorithmSHA256": "05b2621add3714110360fd6b925f743bb8874549f519cc1c1c6ec589b80dd433",
+  "inputSHA256": "2d6268570b5dfbec66fb39706b5269e5a5a5a4ac968de77696492a7da29fb4fb",
+  "driverSHA256": "b69a5cbf728cb341643ce87a9531de0491893e8331005286d6fcdaad3bac763c",
+  "hookSHA256": "54fc33b232eea8b14d10f26791937969ac45f1904236c8a3b92c9b98125d5b1a",
+  "prepareSHA256": "7c3f57865f3aa8561447f6809a02bbb1ad4821b398a15392aa33f4452766e7d3",
+  "upstream": "ae724b11a7d4365b8e7de4831d9da0763fd6985e",
+  "cases": [
+    "berkeley",
+    "cohencu",
+    "cohendiv",
+    "euclidex2",
+    "fermat2",
+    "firefly",
+    "freire1",
+    "freire2",
+    "illinois",
+    "lcm",
+    "mannadiv",
+    "mesi",
+    "moesi",
+    "petter",
+    "readerswriters",
+    "sqrt",
+    "wensley",
+    "z3sqrt"
+  ]
+}

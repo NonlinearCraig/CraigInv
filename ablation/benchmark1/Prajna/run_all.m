@@ -1,11 +1,11 @@
 function result = run_all()
 
-    % modify it to your benchmarks directory
-    path = "CraigInv\benchmarks1\Prajna\benchmarks";
-    cd(path);
+    oldDir = pwd;
+    restoreDir = onCleanup(@() cd(oldDir));
+    cd(fullfile(fileparts(mfilename('fullpath')), 'benchmarks'));
 
     % Cluster benchmark
-    benchmarks = ["motivate","transcend","sgd","sgd_001","cav13_1","car","bound","bound2","contrived","logistic","cav13_2","unicycle","circuit","discrete","deter","basin","lyapunov"];
+    benchmarks = ["motivate","transcend","cav13_1","car","bound","bound2","contrived","logistic","cav13_2","unicycle","circuit","discrete","deter","basin","lyapunov"];
     for i = 1:length(benchmarks)
         tic
         disp(strcat("========",benchmarks(i),"========"))

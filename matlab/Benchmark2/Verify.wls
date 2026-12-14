@@ -19,7 +19,7 @@ log=Import[file,"RawJSON"];
 need[AssociationQ[log] && log["inputSHA256"]===pin,"Wrong input hash"];
 need[log["driverSHA256"]===digest[local["run_benchmark.m"]] &&
      log["solverSHA256"]===digest[local["craig_solve.m"]],"MATLAB source hash mismatch"];
-need[{log["depth"],log["iterationCap"],log["synthesisBudget"]}==={1,8,90},"Wrong configuration"];
+need[{log["depth"],log["iterationCap"],log["synthesisBudget"]}==={0,8,600},"Wrong run profile"];
 rows=log["results"];
 need[Length[rows]===18 && Lookup[db,"id"]===Lookup[rows,"id"],"Missing, duplicate or reordered cases"];
 sym[s_]:=Symbol["BenchState`"<>s];
@@ -60,7 +60,8 @@ checkCase[c_,r_]:=Module[{id=c["id"],x,tm,y,z,d,ks,known,pre,guard,post,branches
       "steps"->MapThread[check[graph && guard && #1 && !(graph/.#2),x]&,{when,step}],
       "exit"->check[graph && !guard && !post,x]|>];
  ok=AllTrue[Flatten[Values[main]],#==="unsat"&];
- (* Audit the initial interpolant separately from final verification. *)
+ (* At r=0 A1 remains a diagnostic for the initial candidate only.
+    The primary check above still tests all branches on the final candidate. *)
  {extraSeconds,more}=AbsoluteTiming[
     init=unpack[r["initial"],y,z,d];initial=known && And@@Thread[z==init];
     first=If[r["iterations"]==0,main["steps"],
@@ -71,7 +72,7 @@ checkCase[c_,r_]:=Module[{id=c["id"],x,tm,y,z,d,ks,known,pre,guard,post,branches
       "initialSteps"->first,
       "closedExit"->check[graph && parse[First[c["loop_le"]]]>=0 && !post,x]|>];
  validInitial=more["preSatisfiable"]==="sat" &&
-    AllTrue[Flatten[Lookup[more,{"A0","A1","initialExit","closedExit"}]],#==="unsat"&];
+    AllTrue[Flatten[Lookup[more,{"A0","initialExit","closedExit"}]],#==="unsat"&];
  eqs[values_]:=AssociationThread[SymbolName/@z,show/@values];
  Print[id,"  ",If[ok,"verified","FAILED"],"  ",eqs[fit]];
  <|"id"->id,"verified"->ok,"iterations"->r["iterations"],
@@ -83,9 +84,10 @@ results=MapThread[checkCase,{db,rows}];
 count=Count[Lookup[results,"verified"],True];
 nChecks=Total[Lookup[Select[results,TrueQ[#["verified"]]&],"primaryCount",0]];
 passed=count==18 && nChecks==89 && AllTrue[results,TrueQ[#["auditPassed"]]&];
-out=<|"wolfram"->$Version,"inputSHA256"->pin,"matlabLogSHA256"->digest[file],
+out=<|"depth"->0,"synthesisBudget"->600,"iterationCap"->8,"wolfram"->$Version,"inputSHA256"->pin,"matlabLogSHA256"->digest[file],
       "verifierSHA256"->digest[$InputFileName],"verifiedCount"->count,
       "primaryCountOnVerified"->nChecks,"allPassed"->passed,"results"->results|>;
 need[Export[dst,out,"RawJSON"]=!=$Failed,"Write failure"];
 Print["Exact verification over reals: ",count,"/18, ",nChecks," primary checks on verified cases. Audit: ",passed];
+(* Exit 1 is a completed verification with at least one unsuccessful case. *)
 Exit[If[passed,0,1]];

@@ -9,14 +9,8 @@ row.degree=c.file_template.degree; row.branches=numel(c.branches);
 row.sideConditions=m.known;
 row.trace={}; row.iterations=0;
 current=features(m.x,m);
-steps=cell(numel(c.branches),1);
-% Initial graph covers Pre and the simultaneous one-step images (depth 1).
+% Depth 0: use Pre for coverage. Keep the original exit certificate in initialize.
 [A,b]=cover(current,ideal(m.pre),h);
-for j=1:numel(steps)
-    steps{j}=features(m.next{j},m);
-    [U,v]=cover(steps{j},ideal([m.pre;{m.guard};m.when{j}]),h);
-    A=[A;U]; b=[b;v]; %#ok<AGROW>
-end
 [A,b]=uniqueRows(A,b);
 [init,problem,weights]=initialize(m,A,b,t0,budget);
 if isempty(init),row.status='no_initial';return;end
@@ -26,10 +20,12 @@ row.initial=record(m.powers,a);
 row.initialSeconds=toc(t0);
 % Coefficient maps for the current graph and its images reduced modulo
 % the equalities available on each branch.
-maps=cell(size(steps));
-for j=1:numel(steps)
+% Branch updates are used only after the initial candidate has been fixed.
+maps=cell(numel(c.branches),1);
+for j=1:numel(maps)
+    step=features(m.next{j},m);
     gb=ideal([m.K;{m.guard};m.when{j}]);
-    [E,T]=collect(reduceAll([current;steps{j}],gb));
+    [E,T]=collect(reduceAll([current;step],gb));
     idx=h+k;
     maps{j}=struct('E',E,'Z',T(:,1:h),'V',T(:,h+1:idx),...
         'ZN',T(:,idx+1:idx+h),'VN',T(:,idx+h+1:end),...
@@ -233,7 +229,23 @@ if isA
     out=cellfun(@(s)snap(value(s),1e-6),vars,'UniformOutput',false);
     for i=1:numel(out),assert(all(isfinite(out{i}(:))));end
 else
-    out=snap(value(a),1e-6);
+    raw=value(a);
+    missing=find(isnan(raw));
+    if ~isempty(missing)
+        % YALMIP may omit coefficients absent from the fixed-M problem.
+        % Only an exactly zero column in EVERY constraint can be set to 0.
+        assert(nnz(P.A(:,missing))==0 && nnz(P.G(:,missing))==0,...
+            'Missing coefficient occurs in an initialization constraint');
+        for j=1:numel(maps)
+            L=maps{j};
+            C=kron(speye(h),L.VN)-kron(M{j},L.V);
+            assert(nnz(C(:,missing))==0,'Missing coefficient occurs in a branch');
+        end
+        raw(missing)=0;
+        report.unusedCoefficientsSetToZero=missing(:)';
+    end
+    assert(all(isfinite(raw(:))),'Nonfinite coefficient in step B');
+    out=snap(raw,1e-6);
     % A near-zero numerical slack is not a certificate. If rounding does
     % not close the identities, solve their zero-slack linear system at M.
     if value(lambda)<1e-5 && defectNorm(maps,out)>1e-9

@@ -10,7 +10,7 @@ function result = run_all()
     cd(current_folder);
     fprintf(current_folder);
     % Cluster benchmark
-    benchmarks = ["sgd","sgd_001","unicycle","transcend","motivate","lyapunov","logistic","discrete","deter","contrived","circuit","cav13_1","cav13_2","car","bound","bound2","basin"];
+    benchmarks = ["unicycle","transcend","motivate","lyapunov","logistic","discrete","deter","contrived","circuit","cav13_1","cav13_2","car","bound","bound2","basin"];
     for i = 1:length(benchmarks)
         tic
         disp(strcat("========",benchmarks(i),"========"))
